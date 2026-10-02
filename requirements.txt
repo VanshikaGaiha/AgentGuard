@@ -1,0 +1,4 @@
+pandas
+numpy
+rank-bm25
+fastembed
