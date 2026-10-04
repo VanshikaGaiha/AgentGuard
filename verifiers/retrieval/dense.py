@@ -1,5 +1,8 @@
+import os
 from pathlib import Path
 import re
+
+os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
 
 import numpy as np
 from fastembed import TextEmbedding

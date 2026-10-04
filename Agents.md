@@ -110,6 +110,15 @@ Top-3 1.0000
 Top-5 1.0000
 ```
 
+Dense semantic retrieval (FastEmbed BAAI/bge-small-en-v1.5):
+
+``` text
+1,200 queries
+Top-1 0.6417
+Top-3 0.8225
+Top-5 0.8725
+```
+
 Never present either 100% result as general real-world performance.
 
 ## Retrieval progression
@@ -117,8 +126,8 @@ Never present either 100% result as general real-world performance.
 ``` text
 Exact lookup COMPLETE
 BM25         COMPLETE
-Dense        IN PROGRESS
-Hybrid       PLANNED
+Dense        COMPLETE
+Hybrid       IN PROGRESS
 ```
 
 Preserve each baseline and evaluate retrieval separately from
@@ -126,10 +135,9 @@ verification.
 
 ## Immediate task
 
-Complete dense retrieval with FastEmbed and `BAAI/bge-small-en-v1.5`,
-then create a 1,200-query dense evaluation measuring Top-1/Top-3/Top-5.
-Do not integrate it into the AgentGuard gate or skip directly to hybrid
-retrieval before independent evaluation.
+Implement BM25 + Dense Hybrid Fusion (Reciprocal Rank Fusion / RRF)
+and benchmark it on the same 1,200 queries to demonstrate combined
+lexical-semantic superiority.
 
 ## Non-negotiable rules
 

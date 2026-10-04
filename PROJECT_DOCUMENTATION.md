@@ -25,8 +25,10 @@ V1 Precision/Recall/F1              1.0000 / 1.0000 / 1.0000
 BM25 retrieval                      COMPLETE
 BM25 1,200-query evaluation         COMPLETE
 BM25 Top-1/Top-3/Top-5              1.0000 / 1.0000 / 1.0000
-Dense retrieval                     IN PROGRESS
-Hybrid retrieval                    NOT STARTED
+Dense retrieval                     COMPLETE
+Dense 1,200-query evaluation        COMPLETE
+Dense Top-1/Top-3/Top-5             0.6417 / 0.8225 / 0.8725
+Hybrid retrieval                    IN PROGRESS
 Actual MCP integration              NOT STARTED
 Semantic/NLI/LLM verification       NOT STARTED
 Conformal calibration               NOT STARTED
@@ -127,20 +129,38 @@ performance.
 
 ## Dense retrieval V3
 
-Dense retrieval is the active next stage using FastEmbed and the planned
-`BAAI/bge-small-en-v1.5` model. It should embed all 1,200 evidence
-documents, rank query/document vectors using cosine similarity, and be
-evaluated independently on the same 1,200-query benchmark.
+`verifiers/retrieval/dense.py` embeds the full 1,200-document evidence corpus
+using FastEmbed and the local `BAAI/bge-small-en-v1.5` model, ranking
+documents by cosine similarity.
 
-Dense retrieval is IN PROGRESS until it imports and passes evaluation.
+Evaluation on the 1,200-query benchmark (`eval/evaluate_dense.py`):
+
+``` text
+1,200 queries
+Top-1 accuracy 0.6417 (770/1200)
+Top-3 recall   0.8225 (987/1200)
+Top-5 recall   0.8725 (1047/1200)
+```
+
+Per-type breakdown:
+- Credit score: Top-1 0.6925, Top-3 0.8350, Top-5 0.8800
+- Income:       Top-1 0.6375, Top-3 0.8650, Top-5 0.9125
+- Loan amount:  Top-1 0.5950, Top-3 0.7675, Top-5 0.8250
+
+**Analysis**: Dense embeddings successfully map semantic domain categories
+(e.g., distinguishing loan vs income vs credit documents), but continuous vector
+space compresses alphanumeric applicant identifiers (`APP-0017` vs `APP-0018`),
+causing occasional near-neighbor confusion. This empirical finding provides
+direct justification for **Hybrid Fusion (BM25 lexical + Dense semantic)**
+as the optimal architecture.
 
 ## Retrieval roadmap
 
 ``` text
 Exact lookup  COMPLETE
 BM25          COMPLETE
-Dense         IN PROGRESS
-Hybrid        NOT STARTED
+Dense         COMPLETE
+Hybrid        IN PROGRESS
 ```
 
 Do not replace earlier baselines; preserve them for comparison.

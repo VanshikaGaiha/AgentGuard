@@ -42,3 +42,4 @@ data/evidence/
 
 data/processed/baseline_evaluation_results.csv
 data/processed/bm25_evaluation_results.csv
+data/processed/dense_evaluation_results.csv
