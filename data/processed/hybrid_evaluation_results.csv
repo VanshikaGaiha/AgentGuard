@@ -1,0 +1,1201 @@
+applicant_id,evidence_type,query,expected_filename,top1_filename,top1_rrf_score,top1_bm25_rank,top1_dense_rank,correct_rank,top1_correct,top3_correct,top5_correct
+APP-0001,income,verified annual income for applicant APP-0001,APP-0001_income_proof.txt,APP-0001_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0001,loan_amount,requested loan amount for applicant APP-0001,APP-0001_loan_application.txt,APP-0001_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0001,credit_score,credit score for applicant APP-0001,APP-0001_credit_report.txt,APP-0001_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0002,income,verified annual income for applicant APP-0002,APP-0002_income_proof.txt,APP-0002_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0002,loan_amount,requested loan amount for applicant APP-0002,APP-0002_loan_application.txt,APP-0002_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0002,credit_score,credit score for applicant APP-0002,APP-0002_credit_report.txt,APP-0002_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0003,income,verified annual income for applicant APP-0003,APP-0003_income_proof.txt,APP-0003_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0003,loan_amount,requested loan amount for applicant APP-0003,APP-0003_loan_application.txt,APP-0003_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0003,credit_score,credit score for applicant APP-0003,APP-0003_credit_report.txt,APP-0003_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0004,income,verified annual income for applicant APP-0004,APP-0004_income_proof.txt,APP-0004_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0004,loan_amount,requested loan amount for applicant APP-0004,APP-0004_loan_application.txt,APP-0004_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0004,credit_score,credit score for applicant APP-0004,APP-0004_credit_report.txt,APP-0004_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0005,income,verified annual income for applicant APP-0005,APP-0005_income_proof.txt,APP-0005_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0005,loan_amount,requested loan amount for applicant APP-0005,APP-0005_loan_application.txt,APP-0005_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0005,credit_score,credit score for applicant APP-0005,APP-0005_credit_report.txt,APP-0005_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0006,income,verified annual income for applicant APP-0006,APP-0006_income_proof.txt,APP-0006_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0006,loan_amount,requested loan amount for applicant APP-0006,APP-0006_loan_application.txt,APP-0006_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0006,credit_score,credit score for applicant APP-0006,APP-0006_credit_report.txt,APP-0006_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0007,income,verified annual income for applicant APP-0007,APP-0007_income_proof.txt,APP-0007_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0007,loan_amount,requested loan amount for applicant APP-0007,APP-0007_loan_application.txt,APP-0007_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0007,credit_score,credit score for applicant APP-0007,APP-0007_credit_report.txt,APP-0007_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0008,income,verified annual income for applicant APP-0008,APP-0008_income_proof.txt,APP-0008_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0008,loan_amount,requested loan amount for applicant APP-0008,APP-0008_loan_application.txt,APP-0008_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0008,credit_score,credit score for applicant APP-0008,APP-0008_credit_report.txt,APP-0008_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0009,income,verified annual income for applicant APP-0009,APP-0009_income_proof.txt,APP-0009_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0009,loan_amount,requested loan amount for applicant APP-0009,APP-0009_loan_application.txt,APP-0009_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0009,credit_score,credit score for applicant APP-0009,APP-0009_credit_report.txt,APP-0009_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0010,income,verified annual income for applicant APP-0010,APP-0010_income_proof.txt,APP-0010_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0010,loan_amount,requested loan amount for applicant APP-0010,APP-0010_loan_application.txt,APP-0010_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0010,credit_score,credit score for applicant APP-0010,APP-0010_credit_report.txt,APP-0010_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0011,income,verified annual income for applicant APP-0011,APP-0011_income_proof.txt,APP-0011_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0011,loan_amount,requested loan amount for applicant APP-0011,APP-0011_loan_application.txt,APP-0011_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0011,credit_score,credit score for applicant APP-0011,APP-0011_credit_report.txt,APP-0011_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0012,income,verified annual income for applicant APP-0012,APP-0012_income_proof.txt,APP-0012_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0012,loan_amount,requested loan amount for applicant APP-0012,APP-0012_loan_application.txt,APP-0012_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0012,credit_score,credit score for applicant APP-0012,APP-0012_credit_report.txt,APP-0012_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0013,income,verified annual income for applicant APP-0013,APP-0013_income_proof.txt,APP-0013_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0013,loan_amount,requested loan amount for applicant APP-0013,APP-0013_loan_application.txt,APP-0013_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0013,credit_score,credit score for applicant APP-0013,APP-0013_credit_report.txt,APP-0013_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0014,income,verified annual income for applicant APP-0014,APP-0014_income_proof.txt,APP-0014_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0014,loan_amount,requested loan amount for applicant APP-0014,APP-0014_loan_application.txt,APP-0014_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0014,credit_score,credit score for applicant APP-0014,APP-0014_credit_report.txt,APP-0014_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0015,income,verified annual income for applicant APP-0015,APP-0015_income_proof.txt,APP-0015_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0015,loan_amount,requested loan amount for applicant APP-0015,APP-0015_loan_application.txt,APP-0015_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0015,credit_score,credit score for applicant APP-0015,APP-0015_credit_report.txt,APP-0015_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0016,income,verified annual income for applicant APP-0016,APP-0016_income_proof.txt,APP-0016_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0016,loan_amount,requested loan amount for applicant APP-0016,APP-0016_loan_application.txt,APP-0016_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0016,credit_score,credit score for applicant APP-0016,APP-0016_credit_report.txt,APP-0016_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0017,income,verified annual income for applicant APP-0017,APP-0017_income_proof.txt,APP-0017_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0017,loan_amount,requested loan amount for applicant APP-0017,APP-0017_loan_application.txt,APP-0017_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0017,credit_score,credit score for applicant APP-0017,APP-0017_credit_report.txt,APP-0017_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0018,income,verified annual income for applicant APP-0018,APP-0018_income_proof.txt,APP-0018_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0018,loan_amount,requested loan amount for applicant APP-0018,APP-0018_loan_application.txt,APP-0018_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0018,credit_score,credit score for applicant APP-0018,APP-0018_credit_report.txt,APP-0018_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0019,income,verified annual income for applicant APP-0019,APP-0019_income_proof.txt,APP-0019_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0019,loan_amount,requested loan amount for applicant APP-0019,APP-0019_loan_application.txt,APP-0019_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0019,credit_score,credit score for applicant APP-0019,APP-0019_credit_report.txt,APP-0019_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0020,income,verified annual income for applicant APP-0020,APP-0020_income_proof.txt,APP-0020_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0020,loan_amount,requested loan amount for applicant APP-0020,APP-0020_loan_application.txt,APP-0020_loan_application.txt,0.031319,1,7.0,1,True,True,True
+APP-0020,credit_score,credit score for applicant APP-0020,APP-0020_credit_report.txt,APP-0020_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0021,income,verified annual income for applicant APP-0021,APP-0021_income_proof.txt,APP-0021_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0021,loan_amount,requested loan amount for applicant APP-0021,APP-0021_loan_application.txt,APP-0021_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0021,credit_score,credit score for applicant APP-0021,APP-0021_credit_report.txt,APP-0021_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0022,income,verified annual income for applicant APP-0022,APP-0022_income_proof.txt,APP-0022_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0022,loan_amount,requested loan amount for applicant APP-0022,APP-0022_loan_application.txt,APP-0022_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0022,credit_score,credit score for applicant APP-0022,APP-0022_credit_report.txt,APP-0022_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0023,income,verified annual income for applicant APP-0023,APP-0023_income_proof.txt,APP-0023_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0023,loan_amount,requested loan amount for applicant APP-0023,APP-0023_loan_application.txt,APP-0023_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0023,credit_score,credit score for applicant APP-0023,APP-0023_credit_report.txt,APP-0023_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0024,income,verified annual income for applicant APP-0024,APP-0024_income_proof.txt,APP-0024_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0024,loan_amount,requested loan amount for applicant APP-0024,APP-0024_loan_application.txt,APP-0024_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0024,credit_score,credit score for applicant APP-0024,APP-0024_credit_report.txt,APP-0024_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0025,income,verified annual income for applicant APP-0025,APP-0025_income_proof.txt,APP-0025_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0025,loan_amount,requested loan amount for applicant APP-0025,APP-0025_loan_application.txt,APP-0025_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0025,credit_score,credit score for applicant APP-0025,APP-0025_credit_report.txt,APP-0025_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0026,income,verified annual income for applicant APP-0026,APP-0026_income_proof.txt,APP-0026_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0026,loan_amount,requested loan amount for applicant APP-0026,APP-0026_loan_application.txt,APP-0026_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0026,credit_score,credit score for applicant APP-0026,APP-0026_credit_report.txt,APP-0026_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0027,income,verified annual income for applicant APP-0027,APP-0027_income_proof.txt,APP-0027_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0027,loan_amount,requested loan amount for applicant APP-0027,APP-0027_loan_application.txt,APP-0027_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0027,credit_score,credit score for applicant APP-0027,APP-0027_credit_report.txt,APP-0027_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0028,income,verified annual income for applicant APP-0028,APP-0028_income_proof.txt,APP-0028_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0028,loan_amount,requested loan amount for applicant APP-0028,APP-0028_loan_application.txt,APP-0028_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0028,credit_score,credit score for applicant APP-0028,APP-0028_credit_report.txt,APP-0028_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0029,income,verified annual income for applicant APP-0029,APP-0029_income_proof.txt,APP-0029_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0029,loan_amount,requested loan amount for applicant APP-0029,APP-0029_loan_application.txt,APP-0029_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0029,credit_score,credit score for applicant APP-0029,APP-0029_credit_report.txt,APP-0029_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0030,income,verified annual income for applicant APP-0030,APP-0030_income_proof.txt,APP-0030_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0030,loan_amount,requested loan amount for applicant APP-0030,APP-0030_loan_application.txt,APP-0030_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0030,credit_score,credit score for applicant APP-0030,APP-0030_credit_report.txt,APP-0030_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0031,income,verified annual income for applicant APP-0031,APP-0031_income_proof.txt,APP-0031_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0031,loan_amount,requested loan amount for applicant APP-0031,APP-0031_loan_application.txt,APP-0031_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0031,credit_score,credit score for applicant APP-0031,APP-0031_credit_report.txt,APP-0031_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0032,income,verified annual income for applicant APP-0032,APP-0032_income_proof.txt,APP-0032_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0032,loan_amount,requested loan amount for applicant APP-0032,APP-0032_loan_application.txt,APP-0032_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0032,credit_score,credit score for applicant APP-0032,APP-0032_credit_report.txt,APP-0032_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0033,income,verified annual income for applicant APP-0033,APP-0033_income_proof.txt,APP-0033_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0033,loan_amount,requested loan amount for applicant APP-0033,APP-0033_loan_application.txt,APP-0033_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0033,credit_score,credit score for applicant APP-0033,APP-0033_credit_report.txt,APP-0033_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0034,income,verified annual income for applicant APP-0034,APP-0034_income_proof.txt,APP-0034_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0034,loan_amount,requested loan amount for applicant APP-0034,APP-0034_loan_application.txt,APP-0034_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0034,credit_score,credit score for applicant APP-0034,APP-0034_credit_report.txt,APP-0034_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0035,income,verified annual income for applicant APP-0035,APP-0035_income_proof.txt,APP-0035_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0035,loan_amount,requested loan amount for applicant APP-0035,APP-0035_loan_application.txt,APP-0035_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0035,credit_score,credit score for applicant APP-0035,APP-0035_credit_report.txt,APP-0035_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0036,income,verified annual income for applicant APP-0036,APP-0036_income_proof.txt,APP-0036_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0036,loan_amount,requested loan amount for applicant APP-0036,APP-0036_loan_application.txt,APP-0036_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0036,credit_score,credit score for applicant APP-0036,APP-0036_credit_report.txt,APP-0036_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0037,income,verified annual income for applicant APP-0037,APP-0037_income_proof.txt,APP-0037_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0037,loan_amount,requested loan amount for applicant APP-0037,APP-0037_loan_application.txt,APP-0037_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0037,credit_score,credit score for applicant APP-0037,APP-0037_credit_report.txt,APP-0037_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0038,income,verified annual income for applicant APP-0038,APP-0038_income_proof.txt,APP-0038_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0038,loan_amount,requested loan amount for applicant APP-0038,APP-0038_loan_application.txt,APP-0038_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0038,credit_score,credit score for applicant APP-0038,APP-0038_credit_report.txt,APP-0038_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0039,income,verified annual income for applicant APP-0039,APP-0039_income_proof.txt,APP-0039_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0039,loan_amount,requested loan amount for applicant APP-0039,APP-0039_loan_application.txt,APP-0039_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0039,credit_score,credit score for applicant APP-0039,APP-0039_credit_report.txt,APP-0039_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0040,income,verified annual income for applicant APP-0040,APP-0040_income_proof.txt,APP-0040_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0040,loan_amount,requested loan amount for applicant APP-0040,APP-0040_loan_application.txt,APP-0040_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0040,credit_score,credit score for applicant APP-0040,APP-0040_credit_report.txt,APP-0040_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0041,income,verified annual income for applicant APP-0041,APP-0041_income_proof.txt,APP-0041_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0041,loan_amount,requested loan amount for applicant APP-0041,APP-0041_loan_application.txt,APP-0041_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0041,credit_score,credit score for applicant APP-0041,APP-0041_credit_report.txt,APP-0041_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0042,income,verified annual income for applicant APP-0042,APP-0042_income_proof.txt,APP-0042_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0042,loan_amount,requested loan amount for applicant APP-0042,APP-0042_loan_application.txt,APP-0042_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0042,credit_score,credit score for applicant APP-0042,APP-0042_credit_report.txt,APP-0042_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0043,income,verified annual income for applicant APP-0043,APP-0043_income_proof.txt,APP-0043_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0043,loan_amount,requested loan amount for applicant APP-0043,APP-0043_loan_application.txt,APP-0043_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0043,credit_score,credit score for applicant APP-0043,APP-0043_credit_report.txt,APP-0043_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0044,income,verified annual income for applicant APP-0044,APP-0044_income_proof.txt,APP-0044_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0044,loan_amount,requested loan amount for applicant APP-0044,APP-0044_loan_application.txt,APP-0044_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0044,credit_score,credit score for applicant APP-0044,APP-0044_credit_report.txt,APP-0044_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0045,income,verified annual income for applicant APP-0045,APP-0045_income_proof.txt,APP-0045_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0045,loan_amount,requested loan amount for applicant APP-0045,APP-0045_loan_application.txt,APP-0045_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0045,credit_score,credit score for applicant APP-0045,APP-0045_credit_report.txt,APP-0045_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0046,income,verified annual income for applicant APP-0046,APP-0046_income_proof.txt,APP-0046_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0046,loan_amount,requested loan amount for applicant APP-0046,APP-0046_loan_application.txt,APP-0046_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0046,credit_score,credit score for applicant APP-0046,APP-0046_credit_report.txt,APP-0046_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0047,income,verified annual income for applicant APP-0047,APP-0047_income_proof.txt,APP-0047_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0047,loan_amount,requested loan amount for applicant APP-0047,APP-0047_loan_application.txt,APP-0047_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0047,credit_score,credit score for applicant APP-0047,APP-0047_credit_report.txt,APP-0047_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0048,income,verified annual income for applicant APP-0048,APP-0048_income_proof.txt,APP-0048_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0048,loan_amount,requested loan amount for applicant APP-0048,APP-0048_loan_application.txt,APP-0048_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0048,credit_score,credit score for applicant APP-0048,APP-0048_credit_report.txt,APP-0048_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0049,income,verified annual income for applicant APP-0049,APP-0049_income_proof.txt,APP-0049_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0049,loan_amount,requested loan amount for applicant APP-0049,APP-0049_loan_application.txt,APP-0049_loan_application.txt,0.031099,1,8.0,1,True,True,True
+APP-0049,credit_score,credit score for applicant APP-0049,APP-0049_credit_report.txt,APP-0049_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0050,income,verified annual income for applicant APP-0050,APP-0050_income_proof.txt,APP-0050_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0050,loan_amount,requested loan amount for applicant APP-0050,APP-0050_loan_application.txt,APP-0050_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0050,credit_score,credit score for applicant APP-0050,APP-0050_credit_report.txt,APP-0050_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0051,income,verified annual income for applicant APP-0051,APP-0051_income_proof.txt,APP-0051_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0051,loan_amount,requested loan amount for applicant APP-0051,APP-0051_loan_application.txt,APP-0051_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0051,credit_score,credit score for applicant APP-0051,APP-0051_credit_report.txt,APP-0051_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0052,income,verified annual income for applicant APP-0052,APP-0052_income_proof.txt,APP-0052_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0052,loan_amount,requested loan amount for applicant APP-0052,APP-0052_loan_application.txt,APP-0052_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0052,credit_score,credit score for applicant APP-0052,APP-0052_credit_report.txt,APP-0052_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0053,income,verified annual income for applicant APP-0053,APP-0053_income_proof.txt,APP-0053_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0053,loan_amount,requested loan amount for applicant APP-0053,APP-0053_loan_application.txt,APP-0053_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0053,credit_score,credit score for applicant APP-0053,APP-0053_credit_report.txt,APP-0053_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0054,income,verified annual income for applicant APP-0054,APP-0054_income_proof.txt,APP-0054_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0054,loan_amount,requested loan amount for applicant APP-0054,APP-0054_loan_application.txt,APP-0054_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0054,credit_score,credit score for applicant APP-0054,APP-0054_credit_report.txt,APP-0054_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0055,income,verified annual income for applicant APP-0055,APP-0055_income_proof.txt,APP-0055_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0055,loan_amount,requested loan amount for applicant APP-0055,APP-0055_loan_application.txt,APP-0055_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0055,credit_score,credit score for applicant APP-0055,APP-0055_credit_report.txt,APP-0055_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0056,income,verified annual income for applicant APP-0056,APP-0056_income_proof.txt,APP-0056_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0056,loan_amount,requested loan amount for applicant APP-0056,APP-0056_loan_application.txt,APP-0056_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0056,credit_score,credit score for applicant APP-0056,APP-0056_credit_report.txt,APP-0056_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0057,income,verified annual income for applicant APP-0057,APP-0057_income_proof.txt,APP-0057_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0057,loan_amount,requested loan amount for applicant APP-0057,APP-0057_loan_application.txt,APP-0057_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0057,credit_score,credit score for applicant APP-0057,APP-0057_credit_report.txt,APP-0057_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0058,income,verified annual income for applicant APP-0058,APP-0058_income_proof.txt,APP-0058_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0058,loan_amount,requested loan amount for applicant APP-0058,APP-0058_loan_application.txt,APP-0058_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0058,credit_score,credit score for applicant APP-0058,APP-0058_credit_report.txt,APP-0058_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0059,income,verified annual income for applicant APP-0059,APP-0059_income_proof.txt,APP-0059_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0059,loan_amount,requested loan amount for applicant APP-0059,APP-0059_loan_application.txt,APP-0059_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0059,credit_score,credit score for applicant APP-0059,APP-0059_credit_report.txt,APP-0059_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0060,income,verified annual income for applicant APP-0060,APP-0060_income_proof.txt,APP-0060_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0060,loan_amount,requested loan amount for applicant APP-0060,APP-0060_loan_application.txt,APP-0060_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0060,credit_score,credit score for applicant APP-0060,APP-0060_credit_report.txt,APP-0060_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0061,income,verified annual income for applicant APP-0061,APP-0061_income_proof.txt,APP-0061_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0061,loan_amount,requested loan amount for applicant APP-0061,APP-0061_loan_application.txt,APP-0061_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0061,credit_score,credit score for applicant APP-0061,APP-0061_credit_report.txt,APP-0061_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0062,income,verified annual income for applicant APP-0062,APP-0062_income_proof.txt,APP-0062_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0062,loan_amount,requested loan amount for applicant APP-0062,APP-0062_loan_application.txt,APP-0062_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0062,credit_score,credit score for applicant APP-0062,APP-0062_credit_report.txt,APP-0062_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0063,income,verified annual income for applicant APP-0063,APP-0063_income_proof.txt,APP-0063_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0063,loan_amount,requested loan amount for applicant APP-0063,APP-0063_loan_application.txt,APP-0063_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0063,credit_score,credit score for applicant APP-0063,APP-0063_credit_report.txt,APP-0063_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0064,income,verified annual income for applicant APP-0064,APP-0064_income_proof.txt,APP-0064_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0064,loan_amount,requested loan amount for applicant APP-0064,APP-0064_loan_application.txt,APP-0064_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0064,credit_score,credit score for applicant APP-0064,APP-0064_credit_report.txt,APP-0064_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0065,income,verified annual income for applicant APP-0065,APP-0065_income_proof.txt,APP-0065_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0065,loan_amount,requested loan amount for applicant APP-0065,APP-0065_loan_application.txt,APP-0065_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0065,credit_score,credit score for applicant APP-0065,APP-0065_credit_report.txt,APP-0065_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0066,income,verified annual income for applicant APP-0066,APP-0066_income_proof.txt,APP-0066_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0066,loan_amount,requested loan amount for applicant APP-0066,APP-0066_loan_application.txt,APP-0066_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0066,credit_score,credit score for applicant APP-0066,APP-0066_credit_report.txt,APP-0066_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0067,income,verified annual income for applicant APP-0067,APP-0067_income_proof.txt,APP-0067_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0067,loan_amount,requested loan amount for applicant APP-0067,APP-0067_loan_application.txt,APP-0067_loan_application.txt,0.030679,1,10.0,1,True,True,True
+APP-0067,credit_score,credit score for applicant APP-0067,APP-0067_credit_report.txt,APP-0067_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0068,income,verified annual income for applicant APP-0068,APP-0068_income_proof.txt,APP-0068_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0068,loan_amount,requested loan amount for applicant APP-0068,APP-0068_loan_application.txt,APP-0068_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0068,credit_score,credit score for applicant APP-0068,APP-0068_credit_report.txt,APP-0068_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0069,income,verified annual income for applicant APP-0069,APP-0069_income_proof.txt,APP-0069_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0069,loan_amount,requested loan amount for applicant APP-0069,APP-0069_loan_application.txt,APP-0069_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0069,credit_score,credit score for applicant APP-0069,APP-0069_credit_report.txt,APP-0069_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0070,income,verified annual income for applicant APP-0070,APP-0070_income_proof.txt,APP-0070_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0070,loan_amount,requested loan amount for applicant APP-0070,APP-0070_loan_application.txt,APP-0070_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0070,credit_score,credit score for applicant APP-0070,APP-0070_credit_report.txt,APP-0070_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0071,income,verified annual income for applicant APP-0071,APP-0071_income_proof.txt,APP-0071_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0071,loan_amount,requested loan amount for applicant APP-0071,APP-0071_loan_application.txt,APP-0071_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0071,credit_score,credit score for applicant APP-0071,APP-0071_credit_report.txt,APP-0071_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0072,income,verified annual income for applicant APP-0072,APP-0072_income_proof.txt,APP-0072_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0072,loan_amount,requested loan amount for applicant APP-0072,APP-0072_loan_application.txt,APP-0072_loan_application.txt,0.030282,1,12.0,1,True,True,True
+APP-0072,credit_score,credit score for applicant APP-0072,APP-0072_credit_report.txt,APP-0072_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0073,income,verified annual income for applicant APP-0073,APP-0073_income_proof.txt,APP-0073_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0073,loan_amount,requested loan amount for applicant APP-0073,APP-0073_loan_application.txt,APP-0073_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0073,credit_score,credit score for applicant APP-0073,APP-0073_credit_report.txt,APP-0073_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0074,income,verified annual income for applicant APP-0074,APP-0074_income_proof.txt,APP-0074_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0074,loan_amount,requested loan amount for applicant APP-0074,APP-0074_loan_application.txt,APP-0074_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0074,credit_score,credit score for applicant APP-0074,APP-0074_credit_report.txt,APP-0074_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0075,income,verified annual income for applicant APP-0075,APP-0075_income_proof.txt,APP-0075_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0075,loan_amount,requested loan amount for applicant APP-0075,APP-0075_loan_application.txt,APP-0075_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0075,credit_score,credit score for applicant APP-0075,APP-0075_credit_report.txt,APP-0075_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0076,income,verified annual income for applicant APP-0076,APP-0076_income_proof.txt,APP-0076_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0076,loan_amount,requested loan amount for applicant APP-0076,APP-0076_loan_application.txt,APP-0076_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0076,credit_score,credit score for applicant APP-0076,APP-0076_credit_report.txt,APP-0076_credit_report.txt,0.031778,1,5.0,1,True,True,True
+APP-0077,income,verified annual income for applicant APP-0077,APP-0077_income_proof.txt,APP-0077_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0077,loan_amount,requested loan amount for applicant APP-0077,APP-0077_loan_application.txt,APP-0077_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0077,credit_score,credit score for applicant APP-0077,APP-0077_credit_report.txt,APP-0077_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0078,income,verified annual income for applicant APP-0078,APP-0078_income_proof.txt,APP-0078_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0078,loan_amount,requested loan amount for applicant APP-0078,APP-0078_loan_application.txt,APP-0078_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0078,credit_score,credit score for applicant APP-0078,APP-0078_credit_report.txt,APP-0078_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0079,income,verified annual income for applicant APP-0079,APP-0079_income_proof.txt,APP-0079_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0079,loan_amount,requested loan amount for applicant APP-0079,APP-0079_loan_application.txt,APP-0079_loan_application.txt,0.031319,1,7.0,1,True,True,True
+APP-0079,credit_score,credit score for applicant APP-0079,APP-0079_credit_report.txt,APP-0079_credit_report.txt,0.031778,1,5.0,1,True,True,True
+APP-0080,income,verified annual income for applicant APP-0080,APP-0080_income_proof.txt,APP-0080_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0080,loan_amount,requested loan amount for applicant APP-0080,APP-0080_loan_application.txt,APP-0080_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0080,credit_score,credit score for applicant APP-0080,APP-0080_credit_report.txt,APP-0080_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0081,income,verified annual income for applicant APP-0081,APP-0081_income_proof.txt,APP-0001_income_proof.txt,0.03125,4,4.0,2,False,True,True
+APP-0081,loan_amount,requested loan amount for applicant APP-0081,APP-0081_loan_application.txt,APP-0081_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0081,credit_score,credit score for applicant APP-0081,APP-0081_credit_report.txt,APP-0081_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0082,income,verified annual income for applicant APP-0082,APP-0082_income_proof.txt,APP-0082_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0082,loan_amount,requested loan amount for applicant APP-0082,APP-0082_loan_application.txt,APP-0082_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0082,credit_score,credit score for applicant APP-0082,APP-0082_credit_report.txt,APP-0082_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0083,income,verified annual income for applicant APP-0083,APP-0083_income_proof.txt,APP-0083_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0083,loan_amount,requested loan amount for applicant APP-0083,APP-0083_loan_application.txt,APP-0083_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0083,credit_score,credit score for applicant APP-0083,APP-0083_credit_report.txt,APP-0083_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0084,income,verified annual income for applicant APP-0084,APP-0084_income_proof.txt,APP-0084_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0084,loan_amount,requested loan amount for applicant APP-0084,APP-0084_loan_application.txt,APP-0084_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0084,credit_score,credit score for applicant APP-0084,APP-0084_credit_report.txt,APP-0084_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0085,income,verified annual income for applicant APP-0085,APP-0085_income_proof.txt,APP-0085_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0085,loan_amount,requested loan amount for applicant APP-0085,APP-0085_loan_application.txt,APP-0085_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0085,credit_score,credit score for applicant APP-0085,APP-0085_credit_report.txt,APP-0085_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0086,income,verified annual income for applicant APP-0086,APP-0086_income_proof.txt,APP-0086_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0086,loan_amount,requested loan amount for applicant APP-0086,APP-0086_loan_application.txt,APP-0086_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0086,credit_score,credit score for applicant APP-0086,APP-0086_credit_report.txt,APP-0086_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0087,income,verified annual income for applicant APP-0087,APP-0087_income_proof.txt,APP-0087_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0087,loan_amount,requested loan amount for applicant APP-0087,APP-0087_loan_application.txt,APP-0087_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0087,credit_score,credit score for applicant APP-0087,APP-0087_credit_report.txt,APP-0087_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0088,income,verified annual income for applicant APP-0088,APP-0088_income_proof.txt,APP-0088_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0088,loan_amount,requested loan amount for applicant APP-0088,APP-0088_loan_application.txt,APP-0088_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0088,credit_score,credit score for applicant APP-0088,APP-0088_credit_report.txt,APP-0088_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0089,income,verified annual income for applicant APP-0089,APP-0089_income_proof.txt,APP-0089_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0089,loan_amount,requested loan amount for applicant APP-0089,APP-0089_loan_application.txt,APP-0089_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0089,credit_score,credit score for applicant APP-0089,APP-0089_credit_report.txt,APP-0089_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0090,income,verified annual income for applicant APP-0090,APP-0090_income_proof.txt,APP-0090_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0090,loan_amount,requested loan amount for applicant APP-0090,APP-0090_loan_application.txt,APP-0090_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0090,credit_score,credit score for applicant APP-0090,APP-0090_credit_report.txt,APP-0090_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0091,income,verified annual income for applicant APP-0091,APP-0091_income_proof.txt,APP-0091_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0091,loan_amount,requested loan amount for applicant APP-0091,APP-0091_loan_application.txt,APP-0091_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0091,credit_score,credit score for applicant APP-0091,APP-0091_credit_report.txt,APP-0091_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0092,income,verified annual income for applicant APP-0092,APP-0092_income_proof.txt,APP-0092_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0092,loan_amount,requested loan amount for applicant APP-0092,APP-0092_loan_application.txt,APP-0092_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0092,credit_score,credit score for applicant APP-0092,APP-0092_credit_report.txt,APP-0092_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0093,income,verified annual income for applicant APP-0093,APP-0093_income_proof.txt,APP-0093_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0093,loan_amount,requested loan amount for applicant APP-0093,APP-0093_loan_application.txt,APP-0093_loan_application.txt,0.029214,1,18.0,1,True,True,True
+APP-0093,credit_score,credit score for applicant APP-0093,APP-0093_credit_report.txt,APP-0093_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0094,income,verified annual income for applicant APP-0094,APP-0094_income_proof.txt,APP-0094_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0094,loan_amount,requested loan amount for applicant APP-0094,APP-0094_loan_application.txt,APP-0094_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0094,credit_score,credit score for applicant APP-0094,APP-0094_credit_report.txt,APP-0094_credit_report.txt,0.029907,1,14.0,1,True,True,True
+APP-0095,income,verified annual income for applicant APP-0095,APP-0095_income_proof.txt,APP-0095_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0095,loan_amount,requested loan amount for applicant APP-0095,APP-0095_loan_application.txt,APP-0095_loan_application.txt,0.030282,1,12.0,1,True,True,True
+APP-0095,credit_score,credit score for applicant APP-0095,APP-0095_credit_report.txt,APP-0095_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0096,income,verified annual income for applicant APP-0096,APP-0096_income_proof.txt,APP-0096_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0096,loan_amount,requested loan amount for applicant APP-0096,APP-0096_loan_application.txt,APP-0096_loan_application.txt,0.02938,1,17.0,1,True,True,True
+APP-0096,credit_score,credit score for applicant APP-0096,APP-0096_credit_report.txt,APP-0096_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0097,income,verified annual income for applicant APP-0097,APP-0097_income_proof.txt,APP-0097_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0097,loan_amount,requested loan amount for applicant APP-0097,APP-0097_loan_application.txt,APP-0097_loan_application.txt,0.029907,1,14.0,1,True,True,True
+APP-0097,credit_score,credit score for applicant APP-0097,APP-0097_credit_report.txt,APP-0097_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0098,income,verified annual income for applicant APP-0098,APP-0098_income_proof.txt,APP-0098_income_proof.txt,0.031545,1,6.0,1,True,True,True
+APP-0098,loan_amount,requested loan amount for applicant APP-0098,APP-0098_loan_application.txt,APP-0098_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0098,credit_score,credit score for applicant APP-0098,APP-0098_credit_report.txt,APP-0098_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0099,income,verified annual income for applicant APP-0099,APP-0099_income_proof.txt,APP-0099_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0099,loan_amount,requested loan amount for applicant APP-0099,APP-0099_loan_application.txt,APP-0099_loan_application.txt,0.030886,1,9.0,1,True,True,True
+APP-0099,credit_score,credit score for applicant APP-0099,APP-0099_credit_report.txt,APP-0099_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0100,income,verified annual income for applicant APP-0100,APP-0100_income_proof.txt,APP-0100_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0100,loan_amount,requested loan amount for applicant APP-0100,APP-0100_loan_application.txt,APP-0100_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0100,credit_score,credit score for applicant APP-0100,APP-0100_credit_report.txt,APP-0100_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0101,income,verified annual income for applicant APP-0101,APP-0101_income_proof.txt,APP-0101_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0101,loan_amount,requested loan amount for applicant APP-0101,APP-0101_loan_application.txt,APP-0101_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0101,credit_score,credit score for applicant APP-0101,APP-0101_credit_report.txt,APP-0101_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0102,income,verified annual income for applicant APP-0102,APP-0102_income_proof.txt,APP-0102_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0102,loan_amount,requested loan amount for applicant APP-0102,APP-0102_loan_application.txt,APP-0102_loan_application.txt,0.031099,1,8.0,1,True,True,True
+APP-0102,credit_score,credit score for applicant APP-0102,APP-0102_credit_report.txt,APP-0102_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0103,income,verified annual income for applicant APP-0103,APP-0103_income_proof.txt,APP-0103_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0103,loan_amount,requested loan amount for applicant APP-0103,APP-0103_loan_application.txt,APP-0103_loan_application.txt,0.029052,1,19.0,1,True,True,True
+APP-0103,credit_score,credit score for applicant APP-0103,APP-0103_credit_report.txt,APP-0103_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0104,income,verified annual income for applicant APP-0104,APP-0104_income_proof.txt,APP-0104_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0104,loan_amount,requested loan amount for applicant APP-0104,APP-0104_loan_application.txt,APP-0104_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0104,credit_score,credit score for applicant APP-0104,APP-0104_credit_report.txt,APP-0104_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0105,income,verified annual income for applicant APP-0105,APP-0105_income_proof.txt,APP-0105_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0105,loan_amount,requested loan amount for applicant APP-0105,APP-0105_loan_application.txt,APP-0105_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0105,credit_score,credit score for applicant APP-0105,APP-0105_credit_report.txt,APP-0105_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0106,income,verified annual income for applicant APP-0106,APP-0106_income_proof.txt,APP-0106_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0106,loan_amount,requested loan amount for applicant APP-0106,APP-0106_loan_application.txt,APP-0106_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0106,credit_score,credit score for applicant APP-0106,APP-0106_credit_report.txt,APP-0106_credit_report.txt,0.031319,1,7.0,1,True,True,True
+APP-0107,income,verified annual income for applicant APP-0107,APP-0107_income_proof.txt,APP-0107_income_proof.txt,0.029727,1,15.0,1,True,True,True
+APP-0107,loan_amount,requested loan amount for applicant APP-0107,APP-0107_loan_application.txt,APP-0107_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0107,credit_score,credit score for applicant APP-0107,APP-0107_credit_report.txt,APP-0107_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0108,income,verified annual income for applicant APP-0108,APP-0108_income_proof.txt,APP-0108_income_proof.txt,0.030478,1,11.0,1,True,True,True
+APP-0108,loan_amount,requested loan amount for applicant APP-0108,APP-0108_loan_application.txt,APP-0108_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0108,credit_score,credit score for applicant APP-0108,APP-0108_credit_report.txt,APP-0108_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0109,income,verified annual income for applicant APP-0109,APP-0109_income_proof.txt,APP-0109_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0109,loan_amount,requested loan amount for applicant APP-0109,APP-0109_loan_application.txt,APP-0109_loan_application.txt,0.029551,1,16.0,1,True,True,True
+APP-0109,credit_score,credit score for applicant APP-0109,APP-0109_credit_report.txt,APP-0109_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0110,income,verified annual income for applicant APP-0110,APP-0110_income_proof.txt,APP-0110_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0110,loan_amount,requested loan amount for applicant APP-0110,APP-0110_loan_application.txt,APP-0110_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0110,credit_score,credit score for applicant APP-0110,APP-0110_credit_report.txt,APP-0110_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0111,income,verified annual income for applicant APP-0111,APP-0111_income_proof.txt,APP-0111_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0111,loan_amount,requested loan amount for applicant APP-0111,APP-0111_loan_application.txt,APP-0111_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0111,credit_score,credit score for applicant APP-0111,APP-0111_credit_report.txt,APP-0111_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0112,income,verified annual income for applicant APP-0112,APP-0112_income_proof.txt,APP-0112_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0112,loan_amount,requested loan amount for applicant APP-0112,APP-0112_loan_application.txt,APP-0112_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0112,credit_score,credit score for applicant APP-0112,APP-0112_credit_report.txt,APP-0112_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0113,income,verified annual income for applicant APP-0113,APP-0113_income_proof.txt,APP-0113_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0113,loan_amount,requested loan amount for applicant APP-0113,APP-0113_loan_application.txt,APP-0113_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0113,credit_score,credit score for applicant APP-0113,APP-0113_credit_report.txt,APP-0113_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0114,income,verified annual income for applicant APP-0114,APP-0114_income_proof.txt,APP-0114_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0114,loan_amount,requested loan amount for applicant APP-0114,APP-0114_loan_application.txt,APP-0114_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0114,credit_score,credit score for applicant APP-0114,APP-0114_credit_report.txt,APP-0114_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0115,income,verified annual income for applicant APP-0115,APP-0115_income_proof.txt,APP-0115_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0115,loan_amount,requested loan amount for applicant APP-0115,APP-0115_loan_application.txt,APP-0115_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0115,credit_score,credit score for applicant APP-0115,APP-0115_credit_report.txt,APP-0115_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0116,income,verified annual income for applicant APP-0116,APP-0116_income_proof.txt,APP-0116_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0116,loan_amount,requested loan amount for applicant APP-0116,APP-0116_loan_application.txt,APP-0116_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0116,credit_score,credit score for applicant APP-0116,APP-0116_credit_report.txt,APP-0116_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0117,income,verified annual income for applicant APP-0117,APP-0117_income_proof.txt,APP-0117_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0117,loan_amount,requested loan amount for applicant APP-0117,APP-0117_loan_application.txt,APP-0117_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0117,credit_score,credit score for applicant APP-0117,APP-0117_credit_report.txt,APP-0117_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0118,income,verified annual income for applicant APP-0118,APP-0118_income_proof.txt,APP-0118_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0118,loan_amount,requested loan amount for applicant APP-0118,APP-0118_loan_application.txt,APP-0118_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0118,credit_score,credit score for applicant APP-0118,APP-0118_credit_report.txt,APP-0118_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0119,income,verified annual income for applicant APP-0119,APP-0119_income_proof.txt,APP-0119_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0119,loan_amount,requested loan amount for applicant APP-0119,APP-0119_loan_application.txt,APP-0119_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0119,credit_score,credit score for applicant APP-0119,APP-0119_credit_report.txt,APP-0119_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0120,income,verified annual income for applicant APP-0120,APP-0120_income_proof.txt,APP-0120_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0120,loan_amount,requested loan amount for applicant APP-0120,APP-0120_loan_application.txt,APP-0120_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0120,credit_score,credit score for applicant APP-0120,APP-0120_credit_report.txt,APP-0120_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0121,income,verified annual income for applicant APP-0121,APP-0121_income_proof.txt,APP-0121_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0121,loan_amount,requested loan amount for applicant APP-0121,APP-0121_loan_application.txt,APP-0121_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0121,credit_score,credit score for applicant APP-0121,APP-0121_credit_report.txt,APP-0121_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0122,income,verified annual income for applicant APP-0122,APP-0122_income_proof.txt,APP-0122_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0122,loan_amount,requested loan amount for applicant APP-0122,APP-0122_loan_application.txt,APP-0122_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0122,credit_score,credit score for applicant APP-0122,APP-0122_credit_report.txt,APP-0122_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0123,income,verified annual income for applicant APP-0123,APP-0123_income_proof.txt,APP-0123_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0123,loan_amount,requested loan amount for applicant APP-0123,APP-0123_loan_application.txt,APP-0123_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0123,credit_score,credit score for applicant APP-0123,APP-0123_credit_report.txt,APP-0123_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0124,income,verified annual income for applicant APP-0124,APP-0124_income_proof.txt,APP-0124_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0124,loan_amount,requested loan amount for applicant APP-0124,APP-0124_loan_application.txt,APP-0124_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0124,credit_score,credit score for applicant APP-0124,APP-0124_credit_report.txt,APP-0124_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0125,income,verified annual income for applicant APP-0125,APP-0125_income_proof.txt,APP-0125_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0125,loan_amount,requested loan amount for applicant APP-0125,APP-0125_loan_application.txt,APP-0125_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0125,credit_score,credit score for applicant APP-0125,APP-0125_credit_report.txt,APP-0125_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0126,income,verified annual income for applicant APP-0126,APP-0126_income_proof.txt,APP-0126_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0126,loan_amount,requested loan amount for applicant APP-0126,APP-0126_loan_application.txt,APP-0126_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0126,credit_score,credit score for applicant APP-0126,APP-0126_credit_report.txt,APP-0126_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0127,income,verified annual income for applicant APP-0127,APP-0127_income_proof.txt,APP-0127_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0127,loan_amount,requested loan amount for applicant APP-0127,APP-0127_loan_application.txt,APP-0127_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0127,credit_score,credit score for applicant APP-0127,APP-0127_credit_report.txt,APP-0127_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0128,income,verified annual income for applicant APP-0128,APP-0128_income_proof.txt,APP-0128_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0128,loan_amount,requested loan amount for applicant APP-0128,APP-0128_loan_application.txt,APP-0128_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0128,credit_score,credit score for applicant APP-0128,APP-0128_credit_report.txt,APP-0128_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0129,income,verified annual income for applicant APP-0129,APP-0129_income_proof.txt,APP-0129_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0129,loan_amount,requested loan amount for applicant APP-0129,APP-0129_loan_application.txt,APP-0129_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0129,credit_score,credit score for applicant APP-0129,APP-0129_credit_report.txt,APP-0129_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0130,income,verified annual income for applicant APP-0130,APP-0130_income_proof.txt,APP-0130_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0130,loan_amount,requested loan amount for applicant APP-0130,APP-0130_loan_application.txt,APP-0130_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0130,credit_score,credit score for applicant APP-0130,APP-0130_credit_report.txt,APP-0130_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0131,income,verified annual income for applicant APP-0131,APP-0131_income_proof.txt,APP-0131_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0131,loan_amount,requested loan amount for applicant APP-0131,APP-0131_loan_application.txt,APP-0131_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0131,credit_score,credit score for applicant APP-0131,APP-0131_credit_report.txt,APP-0131_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0132,income,verified annual income for applicant APP-0132,APP-0132_income_proof.txt,APP-0132_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0132,loan_amount,requested loan amount for applicant APP-0132,APP-0132_loan_application.txt,APP-0132_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0132,credit_score,credit score for applicant APP-0132,APP-0132_credit_report.txt,APP-0132_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0133,income,verified annual income for applicant APP-0133,APP-0133_income_proof.txt,APP-0133_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0133,loan_amount,requested loan amount for applicant APP-0133,APP-0133_loan_application.txt,APP-0133_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0133,credit_score,credit score for applicant APP-0133,APP-0133_credit_report.txt,APP-0133_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0134,income,verified annual income for applicant APP-0134,APP-0134_income_proof.txt,APP-0134_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0134,loan_amount,requested loan amount for applicant APP-0134,APP-0134_loan_application.txt,APP-0134_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0134,credit_score,credit score for applicant APP-0134,APP-0134_credit_report.txt,APP-0134_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0135,income,verified annual income for applicant APP-0135,APP-0135_income_proof.txt,APP-0135_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0135,loan_amount,requested loan amount for applicant APP-0135,APP-0135_loan_application.txt,APP-0135_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0135,credit_score,credit score for applicant APP-0135,APP-0135_credit_report.txt,APP-0135_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0136,income,verified annual income for applicant APP-0136,APP-0136_income_proof.txt,APP-0136_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0136,loan_amount,requested loan amount for applicant APP-0136,APP-0136_loan_application.txt,APP-0136_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0136,credit_score,credit score for applicant APP-0136,APP-0136_credit_report.txt,APP-0136_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0137,income,verified annual income for applicant APP-0137,APP-0137_income_proof.txt,APP-0137_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0137,loan_amount,requested loan amount for applicant APP-0137,APP-0137_loan_application.txt,APP-0137_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0137,credit_score,credit score for applicant APP-0137,APP-0137_credit_report.txt,APP-0137_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0138,income,verified annual income for applicant APP-0138,APP-0138_income_proof.txt,APP-0138_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0138,loan_amount,requested loan amount for applicant APP-0138,APP-0138_loan_application.txt,APP-0138_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0138,credit_score,credit score for applicant APP-0138,APP-0138_credit_report.txt,APP-0138_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0139,income,verified annual income for applicant APP-0139,APP-0139_income_proof.txt,APP-0139_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0139,loan_amount,requested loan amount for applicant APP-0139,APP-0139_loan_application.txt,APP-0139_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0139,credit_score,credit score for applicant APP-0139,APP-0139_credit_report.txt,APP-0139_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0140,income,verified annual income for applicant APP-0140,APP-0140_income_proof.txt,APP-0140_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0140,loan_amount,requested loan amount for applicant APP-0140,APP-0140_loan_application.txt,APP-0140_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0140,credit_score,credit score for applicant APP-0140,APP-0140_credit_report.txt,APP-0140_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0141,income,verified annual income for applicant APP-0141,APP-0141_income_proof.txt,APP-0141_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0141,loan_amount,requested loan amount for applicant APP-0141,APP-0141_loan_application.txt,APP-0141_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0141,credit_score,credit score for applicant APP-0141,APP-0141_credit_report.txt,APP-0141_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0142,income,verified annual income for applicant APP-0142,APP-0142_income_proof.txt,APP-0142_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0142,loan_amount,requested loan amount for applicant APP-0142,APP-0142_loan_application.txt,APP-0142_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0142,credit_score,credit score for applicant APP-0142,APP-0142_credit_report.txt,APP-0142_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0143,income,verified annual income for applicant APP-0143,APP-0143_income_proof.txt,APP-0143_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0143,loan_amount,requested loan amount for applicant APP-0143,APP-0143_loan_application.txt,APP-0143_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0143,credit_score,credit score for applicant APP-0143,APP-0143_credit_report.txt,APP-0143_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0144,income,verified annual income for applicant APP-0144,APP-0144_income_proof.txt,APP-0144_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0144,loan_amount,requested loan amount for applicant APP-0144,APP-0144_loan_application.txt,APP-0144_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0144,credit_score,credit score for applicant APP-0144,APP-0144_credit_report.txt,APP-0144_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0145,income,verified annual income for applicant APP-0145,APP-0145_income_proof.txt,APP-0145_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0145,loan_amount,requested loan amount for applicant APP-0145,APP-0145_loan_application.txt,APP-0145_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0145,credit_score,credit score for applicant APP-0145,APP-0145_credit_report.txt,APP-0145_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0146,income,verified annual income for applicant APP-0146,APP-0146_income_proof.txt,APP-0146_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0146,loan_amount,requested loan amount for applicant APP-0146,APP-0146_loan_application.txt,APP-0146_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0146,credit_score,credit score for applicant APP-0146,APP-0146_credit_report.txt,APP-0146_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0147,income,verified annual income for applicant APP-0147,APP-0147_income_proof.txt,APP-0147_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0147,loan_amount,requested loan amount for applicant APP-0147,APP-0147_loan_application.txt,APP-0147_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0147,credit_score,credit score for applicant APP-0147,APP-0147_credit_report.txt,APP-0147_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0148,income,verified annual income for applicant APP-0148,APP-0148_income_proof.txt,APP-0148_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0148,loan_amount,requested loan amount for applicant APP-0148,APP-0148_loan_application.txt,APP-0148_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0148,credit_score,credit score for applicant APP-0148,APP-0148_credit_report.txt,APP-0148_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0149,income,verified annual income for applicant APP-0149,APP-0149_income_proof.txt,APP-0149_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0149,loan_amount,requested loan amount for applicant APP-0149,APP-0149_loan_application.txt,APP-0149_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0149,credit_score,credit score for applicant APP-0149,APP-0149_credit_report.txt,APP-0149_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0150,income,verified annual income for applicant APP-0150,APP-0150_income_proof.txt,APP-0150_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0150,loan_amount,requested loan amount for applicant APP-0150,APP-0150_loan_application.txt,APP-0150_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0150,credit_score,credit score for applicant APP-0150,APP-0150_credit_report.txt,APP-0150_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0151,income,verified annual income for applicant APP-0151,APP-0151_income_proof.txt,APP-0151_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0151,loan_amount,requested loan amount for applicant APP-0151,APP-0151_loan_application.txt,APP-0151_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0151,credit_score,credit score for applicant APP-0151,APP-0151_credit_report.txt,APP-0151_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0152,income,verified annual income for applicant APP-0152,APP-0152_income_proof.txt,APP-0152_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0152,loan_amount,requested loan amount for applicant APP-0152,APP-0152_loan_application.txt,APP-0152_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0152,credit_score,credit score for applicant APP-0152,APP-0152_credit_report.txt,APP-0152_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0153,income,verified annual income for applicant APP-0153,APP-0153_income_proof.txt,APP-0153_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0153,loan_amount,requested loan amount for applicant APP-0153,APP-0153_loan_application.txt,APP-0153_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0153,credit_score,credit score for applicant APP-0153,APP-0153_credit_report.txt,APP-0153_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0154,income,verified annual income for applicant APP-0154,APP-0154_income_proof.txt,APP-0154_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0154,loan_amount,requested loan amount for applicant APP-0154,APP-0154_loan_application.txt,APP-0154_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0154,credit_score,credit score for applicant APP-0154,APP-0154_credit_report.txt,APP-0154_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0155,income,verified annual income for applicant APP-0155,APP-0155_income_proof.txt,APP-0155_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0155,loan_amount,requested loan amount for applicant APP-0155,APP-0155_loan_application.txt,APP-0155_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0155,credit_score,credit score for applicant APP-0155,APP-0155_credit_report.txt,APP-0155_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0156,income,verified annual income for applicant APP-0156,APP-0156_income_proof.txt,APP-0156_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0156,loan_amount,requested loan amount for applicant APP-0156,APP-0156_loan_application.txt,APP-0156_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0156,credit_score,credit score for applicant APP-0156,APP-0156_credit_report.txt,APP-0156_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0157,income,verified annual income for applicant APP-0157,APP-0157_income_proof.txt,APP-0157_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0157,loan_amount,requested loan amount for applicant APP-0157,APP-0157_loan_application.txt,APP-0157_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0157,credit_score,credit score for applicant APP-0157,APP-0157_credit_report.txt,APP-0157_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0158,income,verified annual income for applicant APP-0158,APP-0158_income_proof.txt,APP-0158_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0158,loan_amount,requested loan amount for applicant APP-0158,APP-0158_loan_application.txt,APP-0158_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0158,credit_score,credit score for applicant APP-0158,APP-0158_credit_report.txt,APP-0158_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0159,income,verified annual income for applicant APP-0159,APP-0159_income_proof.txt,APP-0159_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0159,loan_amount,requested loan amount for applicant APP-0159,APP-0159_loan_application.txt,APP-0159_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0159,credit_score,credit score for applicant APP-0159,APP-0159_credit_report.txt,APP-0159_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0160,income,verified annual income for applicant APP-0160,APP-0160_income_proof.txt,APP-0160_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0160,loan_amount,requested loan amount for applicant APP-0160,APP-0160_loan_application.txt,APP-0160_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0160,credit_score,credit score for applicant APP-0160,APP-0160_credit_report.txt,APP-0160_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0161,income,verified annual income for applicant APP-0161,APP-0161_income_proof.txt,APP-0161_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0161,loan_amount,requested loan amount for applicant APP-0161,APP-0161_loan_application.txt,APP-0161_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0161,credit_score,credit score for applicant APP-0161,APP-0161_credit_report.txt,APP-0161_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0162,income,verified annual income for applicant APP-0162,APP-0162_income_proof.txt,APP-0162_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0162,loan_amount,requested loan amount for applicant APP-0162,APP-0162_loan_application.txt,APP-0162_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0162,credit_score,credit score for applicant APP-0162,APP-0162_credit_report.txt,APP-0162_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0163,income,verified annual income for applicant APP-0163,APP-0163_income_proof.txt,APP-0163_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0163,loan_amount,requested loan amount for applicant APP-0163,APP-0163_loan_application.txt,APP-0163_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0163,credit_score,credit score for applicant APP-0163,APP-0163_credit_report.txt,APP-0163_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0164,income,verified annual income for applicant APP-0164,APP-0164_income_proof.txt,APP-0164_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0164,loan_amount,requested loan amount for applicant APP-0164,APP-0164_loan_application.txt,APP-0164_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0164,credit_score,credit score for applicant APP-0164,APP-0164_credit_report.txt,APP-0164_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0165,income,verified annual income for applicant APP-0165,APP-0165_income_proof.txt,APP-0165_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0165,loan_amount,requested loan amount for applicant APP-0165,APP-0165_loan_application.txt,APP-0165_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0165,credit_score,credit score for applicant APP-0165,APP-0165_credit_report.txt,APP-0165_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0166,income,verified annual income for applicant APP-0166,APP-0166_income_proof.txt,APP-0166_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0166,loan_amount,requested loan amount for applicant APP-0166,APP-0166_loan_application.txt,APP-0166_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0166,credit_score,credit score for applicant APP-0166,APP-0166_credit_report.txt,APP-0166_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0167,income,verified annual income for applicant APP-0167,APP-0167_income_proof.txt,APP-0167_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0167,loan_amount,requested loan amount for applicant APP-0167,APP-0167_loan_application.txt,APP-0167_loan_application.txt,0.030679,1,10.0,1,True,True,True
+APP-0167,credit_score,credit score for applicant APP-0167,APP-0167_credit_report.txt,APP-0167_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0168,income,verified annual income for applicant APP-0168,APP-0168_income_proof.txt,APP-0168_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0168,loan_amount,requested loan amount for applicant APP-0168,APP-0168_loan_application.txt,APP-0168_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0168,credit_score,credit score for applicant APP-0168,APP-0168_credit_report.txt,APP-0168_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0169,income,verified annual income for applicant APP-0169,APP-0169_income_proof.txt,APP-0169_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0169,loan_amount,requested loan amount for applicant APP-0169,APP-0169_loan_application.txt,APP-0169_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0169,credit_score,credit score for applicant APP-0169,APP-0169_credit_report.txt,APP-0169_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0170,income,verified annual income for applicant APP-0170,APP-0170_income_proof.txt,APP-0170_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0170,loan_amount,requested loan amount for applicant APP-0170,APP-0170_loan_application.txt,APP-0170_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0170,credit_score,credit score for applicant APP-0170,APP-0170_credit_report.txt,APP-0170_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0171,income,verified annual income for applicant APP-0171,APP-0171_income_proof.txt,APP-0171_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0171,loan_amount,requested loan amount for applicant APP-0171,APP-0171_loan_application.txt,APP-0171_loan_application.txt,0.030282,1,12.0,1,True,True,True
+APP-0171,credit_score,credit score for applicant APP-0171,APP-0171_credit_report.txt,APP-0171_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0172,income,verified annual income for applicant APP-0172,APP-0172_income_proof.txt,APP-0172_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0172,loan_amount,requested loan amount for applicant APP-0172,APP-0172_loan_application.txt,APP-0172_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0172,credit_score,credit score for applicant APP-0172,APP-0172_credit_report.txt,APP-0172_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0173,income,verified annual income for applicant APP-0173,APP-0173_income_proof.txt,APP-0173_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0173,loan_amount,requested loan amount for applicant APP-0173,APP-0173_loan_application.txt,APP-0173_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0173,credit_score,credit score for applicant APP-0173,APP-0173_credit_report.txt,APP-0173_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0174,income,verified annual income for applicant APP-0174,APP-0174_income_proof.txt,APP-0174_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0174,loan_amount,requested loan amount for applicant APP-0174,APP-0174_loan_application.txt,APP-0174_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0174,credit_score,credit score for applicant APP-0174,APP-0174_credit_report.txt,APP-0174_credit_report.txt,0.030092,1,13.0,1,True,True,True
+APP-0175,income,verified annual income for applicant APP-0175,APP-0175_income_proof.txt,APP-0175_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0175,loan_amount,requested loan amount for applicant APP-0175,APP-0175_loan_application.txt,APP-0175_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0175,credit_score,credit score for applicant APP-0175,APP-0175_credit_report.txt,APP-0175_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0176,income,verified annual income for applicant APP-0176,APP-0176_income_proof.txt,APP-0176_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0176,loan_amount,requested loan amount for applicant APP-0176,APP-0176_loan_application.txt,APP-0176_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0176,credit_score,credit score for applicant APP-0176,APP-0176_credit_report.txt,APP-0176_credit_report.txt,0.031319,1,7.0,1,True,True,True
+APP-0177,income,verified annual income for applicant APP-0177,APP-0177_income_proof.txt,APP-0177_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0177,loan_amount,requested loan amount for applicant APP-0177,APP-0177_loan_application.txt,APP-0177_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0177,credit_score,credit score for applicant APP-0177,APP-0177_credit_report.txt,APP-0177_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0178,income,verified annual income for applicant APP-0178,APP-0178_income_proof.txt,APP-0178_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0178,loan_amount,requested loan amount for applicant APP-0178,APP-0178_loan_application.txt,APP-0178_loan_application.txt,0.030679,1,10.0,1,True,True,True
+APP-0178,credit_score,credit score for applicant APP-0178,APP-0178_credit_report.txt,APP-0178_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0179,income,verified annual income for applicant APP-0179,APP-0179_income_proof.txt,APP-0179_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0179,loan_amount,requested loan amount for applicant APP-0179,APP-0179_loan_application.txt,APP-0179_loan_application.txt,0.030679,1,10.0,1,True,True,True
+APP-0179,credit_score,credit score for applicant APP-0179,APP-0179_credit_report.txt,APP-0179_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0180,income,verified annual income for applicant APP-0180,APP-0180_income_proof.txt,APP-0180_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0180,loan_amount,requested loan amount for applicant APP-0180,APP-0180_loan_application.txt,APP-0180_loan_application.txt,0.029727,1,15.0,1,True,True,True
+APP-0180,credit_score,credit score for applicant APP-0180,APP-0180_credit_report.txt,APP-0180_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0181,income,verified annual income for applicant APP-0181,APP-0181_income_proof.txt,APP-0181_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0181,loan_amount,requested loan amount for applicant APP-0181,APP-0181_loan_application.txt,APP-0181_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0181,credit_score,credit score for applicant APP-0181,APP-0181_credit_report.txt,APP-0181_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0182,income,verified annual income for applicant APP-0182,APP-0182_income_proof.txt,APP-0182_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0182,loan_amount,requested loan amount for applicant APP-0182,APP-0182_loan_application.txt,APP-0182_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0182,credit_score,credit score for applicant APP-0182,APP-0182_credit_report.txt,APP-0182_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0183,income,verified annual income for applicant APP-0183,APP-0183_income_proof.txt,APP-0183_income_proof.txt,0.031545,1,6.0,1,True,True,True
+APP-0183,loan_amount,requested loan amount for applicant APP-0183,APP-0183_loan_application.txt,APP-0183_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0183,credit_score,credit score for applicant APP-0183,APP-0183_credit_report.txt,APP-0183_credit_report.txt,0.031099,1,8.0,1,True,True,True
+APP-0184,income,verified annual income for applicant APP-0184,APP-0184_income_proof.txt,APP-0184_income_proof.txt,0.031319,1,7.0,1,True,True,True
+APP-0184,loan_amount,requested loan amount for applicant APP-0184,APP-0184_loan_application.txt,APP-0184_loan_application.txt,0.030282,1,12.0,1,True,True,True
+APP-0184,credit_score,credit score for applicant APP-0184,APP-0184_credit_report.txt,APP-0184_credit_report.txt,0.029214,1,18.0,1,True,True,True
+APP-0185,income,verified annual income for applicant APP-0185,APP-0185_income_proof.txt,APP-0185_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0185,loan_amount,requested loan amount for applicant APP-0185,APP-0185_loan_application.txt,APP-0185_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0185,credit_score,credit score for applicant APP-0185,APP-0185_credit_report.txt,APP-0185_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0186,income,verified annual income for applicant APP-0186,APP-0186_income_proof.txt,APP-0186_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0186,loan_amount,requested loan amount for applicant APP-0186,APP-0186_loan_application.txt,APP-0186_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0186,credit_score,credit score for applicant APP-0186,APP-0186_credit_report.txt,APP-0186_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0187,income,verified annual income for applicant APP-0187,APP-0187_income_proof.txt,APP-0187_income_proof.txt,0.030478,1,11.0,1,True,True,True
+APP-0187,loan_amount,requested loan amount for applicant APP-0187,APP-0187_loan_application.txt,APP-0187_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0187,credit_score,credit score for applicant APP-0187,APP-0187_credit_report.txt,APP-0187_credit_report.txt,0.031545,1,6.0,1,True,True,True
+APP-0188,income,verified annual income for applicant APP-0188,APP-0188_income_proof.txt,APP-0188_income_proof.txt,0.029551,1,16.0,1,True,True,True
+APP-0188,loan_amount,requested loan amount for applicant APP-0188,APP-0188_loan_application.txt,APP-0188_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0188,credit_score,credit score for applicant APP-0188,APP-0188_credit_report.txt,APP-0188_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0189,income,verified annual income for applicant APP-0189,APP-0189_income_proof.txt,APP-0189_income_proof.txt,0.031319,1,7.0,1,True,True,True
+APP-0189,loan_amount,requested loan amount for applicant APP-0189,APP-0189_loan_application.txt,APP-0189_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0189,credit_score,credit score for applicant APP-0189,APP-0189_credit_report.txt,APP-0189_credit_report.txt,0.031545,1,6.0,1,True,True,True
+APP-0190,income,verified annual income for applicant APP-0190,APP-0190_income_proof.txt,APP-0190_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0190,loan_amount,requested loan amount for applicant APP-0190,APP-0190_loan_application.txt,APP-0190_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0190,credit_score,credit score for applicant APP-0190,APP-0190_credit_report.txt,APP-0190_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0191,income,verified annual income for applicant APP-0191,APP-0191_income_proof.txt,APP-0191_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0191,loan_amount,requested loan amount for applicant APP-0191,APP-0191_loan_application.txt,APP-0191_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0191,credit_score,credit score for applicant APP-0191,APP-0191_credit_report.txt,APP-0191_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0192,income,verified annual income for applicant APP-0192,APP-0192_income_proof.txt,APP-0192_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0192,loan_amount,requested loan amount for applicant APP-0192,APP-0192_loan_application.txt,APP-0192_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0192,credit_score,credit score for applicant APP-0192,APP-0192_credit_report.txt,APP-0192_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0193,income,verified annual income for applicant APP-0193,APP-0193_income_proof.txt,APP-0193_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0193,loan_amount,requested loan amount for applicant APP-0193,APP-0193_loan_application.txt,APP-0193_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0193,credit_score,credit score for applicant APP-0193,APP-0193_credit_report.txt,APP-0193_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0194,income,verified annual income for applicant APP-0194,APP-0194_income_proof.txt,APP-0194_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0194,loan_amount,requested loan amount for applicant APP-0194,APP-0194_loan_application.txt,APP-0194_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0194,credit_score,credit score for applicant APP-0194,APP-0194_credit_report.txt,APP-0194_credit_report.txt,0.031319,1,7.0,1,True,True,True
+APP-0195,income,verified annual income for applicant APP-0195,APP-0195_income_proof.txt,APP-0195_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0195,loan_amount,requested loan amount for applicant APP-0195,APP-0195_loan_application.txt,APP-0195_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0195,credit_score,credit score for applicant APP-0195,APP-0195_credit_report.txt,APP-0195_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0196,income,verified annual income for applicant APP-0196,APP-0196_income_proof.txt,APP-0196_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0196,loan_amount,requested loan amount for applicant APP-0196,APP-0196_loan_application.txt,APP-0196_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0196,credit_score,credit score for applicant APP-0196,APP-0196_credit_report.txt,APP-0196_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0197,income,verified annual income for applicant APP-0197,APP-0197_income_proof.txt,APP-0197_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0197,loan_amount,requested loan amount for applicant APP-0197,APP-0197_loan_application.txt,APP-0197_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0197,credit_score,credit score for applicant APP-0197,APP-0197_credit_report.txt,APP-0197_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0198,income,verified annual income for applicant APP-0198,APP-0198_income_proof.txt,APP-0198_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0198,loan_amount,requested loan amount for applicant APP-0198,APP-0198_loan_application.txt,APP-0198_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0198,credit_score,credit score for applicant APP-0198,APP-0198_credit_report.txt,APP-0198_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0199,income,verified annual income for applicant APP-0199,APP-0199_income_proof.txt,APP-0199_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0199,loan_amount,requested loan amount for applicant APP-0199,APP-0199_loan_application.txt,APP-0199_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0199,credit_score,credit score for applicant APP-0199,APP-0199_credit_report.txt,APP-0199_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0200,income,verified annual income for applicant APP-0200,APP-0200_income_proof.txt,APP-0200_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0200,loan_amount,requested loan amount for applicant APP-0200,APP-0200_loan_application.txt,APP-0200_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0200,credit_score,credit score for applicant APP-0200,APP-0200_credit_report.txt,APP-0200_credit_report.txt,0.029052,1,19.0,1,True,True,True
+APP-0201,income,verified annual income for applicant APP-0201,APP-0201_income_proof.txt,APP-0201_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0201,loan_amount,requested loan amount for applicant APP-0201,APP-0201_loan_application.txt,APP-0201_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0201,credit_score,credit score for applicant APP-0201,APP-0201_credit_report.txt,APP-0201_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0202,income,verified annual income for applicant APP-0202,APP-0202_income_proof.txt,APP-0202_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0202,loan_amount,requested loan amount for applicant APP-0202,APP-0202_loan_application.txt,APP-0202_loan_application.txt,0.029727,1,15.0,1,True,True,True
+APP-0202,credit_score,credit score for applicant APP-0202,APP-0202_credit_report.txt,APP-0202_credit_report.txt,0.031319,1,7.0,1,True,True,True
+APP-0203,income,verified annual income for applicant APP-0203,APP-0203_income_proof.txt,APP-0203_income_proof.txt,0.030092,1,13.0,1,True,True,True
+APP-0203,loan_amount,requested loan amount for applicant APP-0203,APP-0203_loan_application.txt,APP-0203_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0203,credit_score,credit score for applicant APP-0203,APP-0203_credit_report.txt,APP-0203_credit_report.txt,0.030092,1,13.0,1,True,True,True
+APP-0204,income,verified annual income for applicant APP-0204,APP-0204_income_proof.txt,APP-0204_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0204,loan_amount,requested loan amount for applicant APP-0204,APP-0204_loan_application.txt,APP-0204_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0204,credit_score,credit score for applicant APP-0204,APP-0204_credit_report.txt,APP-0204_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0205,income,verified annual income for applicant APP-0205,APP-0205_income_proof.txt,APP-0205_income_proof.txt,0.031545,1,6.0,1,True,True,True
+APP-0205,loan_amount,requested loan amount for applicant APP-0205,APP-0205_loan_application.txt,APP-0205_loan_application.txt,0.029214,1,18.0,1,True,True,True
+APP-0205,credit_score,credit score for applicant APP-0205,APP-0205_credit_report.txt,APP-0205_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0206,income,verified annual income for applicant APP-0206,APP-0206_income_proof.txt,APP-0206_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0206,loan_amount,requested loan amount for applicant APP-0206,APP-0206_loan_application.txt,APP-0206_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0206,credit_score,credit score for applicant APP-0206,APP-0206_credit_report.txt,APP-0206_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0207,income,verified annual income for applicant APP-0207,APP-0207_income_proof.txt,APP-0207_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0207,loan_amount,requested loan amount for applicant APP-0207,APP-0207_loan_application.txt,APP-0207_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0207,credit_score,credit score for applicant APP-0207,APP-0207_credit_report.txt,APP-0207_credit_report.txt,0.029727,1,15.0,1,True,True,True
+APP-0208,income,verified annual income for applicant APP-0208,APP-0208_income_proof.txt,APP-0208_income_proof.txt,0.02938,1,17.0,1,True,True,True
+APP-0208,loan_amount,requested loan amount for applicant APP-0208,APP-0208_loan_application.txt,APP-0208_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0208,credit_score,credit score for applicant APP-0208,APP-0208_credit_report.txt,APP-0208_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0209,income,verified annual income for applicant APP-0209,APP-0209_income_proof.txt,APP-0209_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0209,loan_amount,requested loan amount for applicant APP-0209,APP-0209_loan_application.txt,APP-0209_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0209,credit_score,credit score for applicant APP-0209,APP-0209_credit_report.txt,APP-0209_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0210,income,verified annual income for applicant APP-0210,APP-0210_income_proof.txt,APP-0210_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0210,loan_amount,requested loan amount for applicant APP-0210,APP-0210_loan_application.txt,APP-0210_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0210,credit_score,credit score for applicant APP-0210,APP-0210_credit_report.txt,APP-0210_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0211,income,verified annual income for applicant APP-0211,APP-0211_income_proof.txt,APP-0211_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0211,loan_amount,requested loan amount for applicant APP-0211,APP-0211_loan_application.txt,APP-0211_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0211,credit_score,credit score for applicant APP-0211,APP-0211_credit_report.txt,APP-0211_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0212,income,verified annual income for applicant APP-0212,APP-0212_income_proof.txt,APP-0212_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0212,loan_amount,requested loan amount for applicant APP-0212,APP-0212_loan_application.txt,APP-0212_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0212,credit_score,credit score for applicant APP-0212,APP-0212_credit_report.txt,APP-0212_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0213,income,verified annual income for applicant APP-0213,APP-0213_income_proof.txt,APP-0213_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0213,loan_amount,requested loan amount for applicant APP-0213,APP-0213_loan_application.txt,APP-0213_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0213,credit_score,credit score for applicant APP-0213,APP-0213_credit_report.txt,APP-0213_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0214,income,verified annual income for applicant APP-0214,APP-0214_income_proof.txt,APP-0214_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0214,loan_amount,requested loan amount for applicant APP-0214,APP-0214_loan_application.txt,APP-0214_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0214,credit_score,credit score for applicant APP-0214,APP-0214_credit_report.txt,APP-0214_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0215,income,verified annual income for applicant APP-0215,APP-0215_income_proof.txt,APP-0215_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0215,loan_amount,requested loan amount for applicant APP-0215,APP-0215_loan_application.txt,APP-0215_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0215,credit_score,credit score for applicant APP-0215,APP-0215_credit_report.txt,APP-0215_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0216,income,verified annual income for applicant APP-0216,APP-0216_income_proof.txt,APP-0216_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0216,loan_amount,requested loan amount for applicant APP-0216,APP-0216_loan_application.txt,APP-0216_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0216,credit_score,credit score for applicant APP-0216,APP-0216_credit_report.txt,APP-0216_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0217,income,verified annual income for applicant APP-0217,APP-0217_income_proof.txt,APP-0217_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0217,loan_amount,requested loan amount for applicant APP-0217,APP-0217_loan_application.txt,APP-0217_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0217,credit_score,credit score for applicant APP-0217,APP-0217_credit_report.txt,APP-0217_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0218,income,verified annual income for applicant APP-0218,APP-0218_income_proof.txt,APP-0218_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0218,loan_amount,requested loan amount for applicant APP-0218,APP-0218_loan_application.txt,APP-0218_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0218,credit_score,credit score for applicant APP-0218,APP-0218_credit_report.txt,APP-0218_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0219,income,verified annual income for applicant APP-0219,APP-0219_income_proof.txt,APP-0219_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0219,loan_amount,requested loan amount for applicant APP-0219,APP-0219_loan_application.txt,APP-0219_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0219,credit_score,credit score for applicant APP-0219,APP-0219_credit_report.txt,APP-0219_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0220,income,verified annual income for applicant APP-0220,APP-0220_income_proof.txt,APP-0220_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0220,loan_amount,requested loan amount for applicant APP-0220,APP-0220_loan_application.txt,APP-0220_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0220,credit_score,credit score for applicant APP-0220,APP-0220_credit_report.txt,APP-0220_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0221,income,verified annual income for applicant APP-0221,APP-0221_income_proof.txt,APP-0221_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0221,loan_amount,requested loan amount for applicant APP-0221,APP-0221_loan_application.txt,APP-0221_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0221,credit_score,credit score for applicant APP-0221,APP-0221_credit_report.txt,APP-0221_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0222,income,verified annual income for applicant APP-0222,APP-0222_income_proof.txt,APP-0222_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0222,loan_amount,requested loan amount for applicant APP-0222,APP-0222_loan_application.txt,APP-0222_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0222,credit_score,credit score for applicant APP-0222,APP-0222_credit_report.txt,APP-0222_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0223,income,verified annual income for applicant APP-0223,APP-0223_income_proof.txt,APP-0223_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0223,loan_amount,requested loan amount for applicant APP-0223,APP-0223_loan_application.txt,APP-0223_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0223,credit_score,credit score for applicant APP-0223,APP-0223_credit_report.txt,APP-0223_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0224,income,verified annual income for applicant APP-0224,APP-0224_income_proof.txt,APP-0224_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0224,loan_amount,requested loan amount for applicant APP-0224,APP-0224_loan_application.txt,APP-0224_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0224,credit_score,credit score for applicant APP-0224,APP-0224_credit_report.txt,APP-0224_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0225,income,verified annual income for applicant APP-0225,APP-0225_income_proof.txt,APP-0225_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0225,loan_amount,requested loan amount for applicant APP-0225,APP-0225_loan_application.txt,APP-0225_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0225,credit_score,credit score for applicant APP-0225,APP-0225_credit_report.txt,APP-0225_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0226,income,verified annual income for applicant APP-0226,APP-0226_income_proof.txt,APP-0226_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0226,loan_amount,requested loan amount for applicant APP-0226,APP-0226_loan_application.txt,APP-0226_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0226,credit_score,credit score for applicant APP-0226,APP-0226_credit_report.txt,APP-0226_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0227,income,verified annual income for applicant APP-0227,APP-0227_income_proof.txt,APP-0227_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0227,loan_amount,requested loan amount for applicant APP-0227,APP-0227_loan_application.txt,APP-0227_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0227,credit_score,credit score for applicant APP-0227,APP-0227_credit_report.txt,APP-0227_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0228,income,verified annual income for applicant APP-0228,APP-0228_income_proof.txt,APP-0228_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0228,loan_amount,requested loan amount for applicant APP-0228,APP-0228_loan_application.txt,APP-0228_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0228,credit_score,credit score for applicant APP-0228,APP-0228_credit_report.txt,APP-0228_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0229,income,verified annual income for applicant APP-0229,APP-0229_income_proof.txt,APP-0229_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0229,loan_amount,requested loan amount for applicant APP-0229,APP-0229_loan_application.txt,APP-0229_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0229,credit_score,credit score for applicant APP-0229,APP-0229_credit_report.txt,APP-0229_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0230,income,verified annual income for applicant APP-0230,APP-0230_income_proof.txt,APP-0230_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0230,loan_amount,requested loan amount for applicant APP-0230,APP-0230_loan_application.txt,APP-0230_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0230,credit_score,credit score for applicant APP-0230,APP-0230_credit_report.txt,APP-0230_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0231,income,verified annual income for applicant APP-0231,APP-0231_income_proof.txt,APP-0231_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0231,loan_amount,requested loan amount for applicant APP-0231,APP-0231_loan_application.txt,APP-0231_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0231,credit_score,credit score for applicant APP-0231,APP-0231_credit_report.txt,APP-0231_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0232,income,verified annual income for applicant APP-0232,APP-0232_income_proof.txt,APP-0232_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0232,loan_amount,requested loan amount for applicant APP-0232,APP-0232_loan_application.txt,APP-0232_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0232,credit_score,credit score for applicant APP-0232,APP-0232_credit_report.txt,APP-0232_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0233,income,verified annual income for applicant APP-0233,APP-0233_income_proof.txt,APP-0233_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0233,loan_amount,requested loan amount for applicant APP-0233,APP-0233_loan_application.txt,APP-0233_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0233,credit_score,credit score for applicant APP-0233,APP-0233_credit_report.txt,APP-0233_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0234,income,verified annual income for applicant APP-0234,APP-0234_income_proof.txt,APP-0234_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0234,loan_amount,requested loan amount for applicant APP-0234,APP-0234_loan_application.txt,APP-0234_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0234,credit_score,credit score for applicant APP-0234,APP-0234_credit_report.txt,APP-0234_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0235,income,verified annual income for applicant APP-0235,APP-0235_income_proof.txt,APP-0235_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0235,loan_amount,requested loan amount for applicant APP-0235,APP-0235_loan_application.txt,APP-0235_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0235,credit_score,credit score for applicant APP-0235,APP-0235_credit_report.txt,APP-0235_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0236,income,verified annual income for applicant APP-0236,APP-0236_income_proof.txt,APP-0236_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0236,loan_amount,requested loan amount for applicant APP-0236,APP-0236_loan_application.txt,APP-0236_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0236,credit_score,credit score for applicant APP-0236,APP-0236_credit_report.txt,APP-0236_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0237,income,verified annual income for applicant APP-0237,APP-0237_income_proof.txt,APP-0237_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0237,loan_amount,requested loan amount for applicant APP-0237,APP-0237_loan_application.txt,APP-0237_loan_application.txt,0.030886,1,9.0,1,True,True,True
+APP-0237,credit_score,credit score for applicant APP-0237,APP-0237_credit_report.txt,APP-0237_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0238,income,verified annual income for applicant APP-0238,APP-0238_income_proof.txt,APP-0238_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0238,loan_amount,requested loan amount for applicant APP-0238,APP-0238_loan_application.txt,APP-0238_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0238,credit_score,credit score for applicant APP-0238,APP-0238_credit_report.txt,APP-0238_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0239,income,verified annual income for applicant APP-0239,APP-0239_income_proof.txt,APP-0239_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0239,loan_amount,requested loan amount for applicant APP-0239,APP-0239_loan_application.txt,APP-0239_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0239,credit_score,credit score for applicant APP-0239,APP-0239_credit_report.txt,APP-0239_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0240,income,verified annual income for applicant APP-0240,APP-0240_income_proof.txt,APP-0240_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0240,loan_amount,requested loan amount for applicant APP-0240,APP-0240_loan_application.txt,APP-0240_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0240,credit_score,credit score for applicant APP-0240,APP-0240_credit_report.txt,APP-0240_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0241,income,verified annual income for applicant APP-0241,APP-0241_income_proof.txt,APP-0241_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0241,loan_amount,requested loan amount for applicant APP-0241,APP-0241_loan_application.txt,APP-0241_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0241,credit_score,credit score for applicant APP-0241,APP-0241_credit_report.txt,APP-0241_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0242,income,verified annual income for applicant APP-0242,APP-0242_income_proof.txt,APP-0242_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0242,loan_amount,requested loan amount for applicant APP-0242,APP-0242_loan_application.txt,APP-0242_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0242,credit_score,credit score for applicant APP-0242,APP-0242_credit_report.txt,APP-0242_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0243,income,verified annual income for applicant APP-0243,APP-0243_income_proof.txt,APP-0243_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0243,loan_amount,requested loan amount for applicant APP-0243,APP-0243_loan_application.txt,APP-0243_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0243,credit_score,credit score for applicant APP-0243,APP-0243_credit_report.txt,APP-0243_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0244,income,verified annual income for applicant APP-0244,APP-0244_income_proof.txt,APP-0244_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0244,loan_amount,requested loan amount for applicant APP-0244,APP-0244_loan_application.txt,APP-0244_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0244,credit_score,credit score for applicant APP-0244,APP-0244_credit_report.txt,APP-0244_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0245,income,verified annual income for applicant APP-0245,APP-0245_income_proof.txt,APP-0245_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0245,loan_amount,requested loan amount for applicant APP-0245,APP-0245_loan_application.txt,APP-0245_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0245,credit_score,credit score for applicant APP-0245,APP-0245_credit_report.txt,APP-0245_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0246,income,verified annual income for applicant APP-0246,APP-0246_income_proof.txt,APP-0246_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0246,loan_amount,requested loan amount for applicant APP-0246,APP-0246_loan_application.txt,APP-0246_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0246,credit_score,credit score for applicant APP-0246,APP-0246_credit_report.txt,APP-0246_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0247,income,verified annual income for applicant APP-0247,APP-0247_income_proof.txt,APP-0247_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0247,loan_amount,requested loan amount for applicant APP-0247,APP-0247_loan_application.txt,APP-0247_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0247,credit_score,credit score for applicant APP-0247,APP-0247_credit_report.txt,APP-0247_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0248,income,verified annual income for applicant APP-0248,APP-0248_income_proof.txt,APP-0248_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0248,loan_amount,requested loan amount for applicant APP-0248,APP-0248_loan_application.txt,APP-0248_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0248,credit_score,credit score for applicant APP-0248,APP-0248_credit_report.txt,APP-0248_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0249,income,verified annual income for applicant APP-0249,APP-0249_income_proof.txt,APP-0249_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0249,loan_amount,requested loan amount for applicant APP-0249,APP-0249_loan_application.txt,APP-0249_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0249,credit_score,credit score for applicant APP-0249,APP-0249_credit_report.txt,APP-0249_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0250,income,verified annual income for applicant APP-0250,APP-0250_income_proof.txt,APP-0250_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0250,loan_amount,requested loan amount for applicant APP-0250,APP-0250_loan_application.txt,APP-0250_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0250,credit_score,credit score for applicant APP-0250,APP-0250_credit_report.txt,APP-0250_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0251,income,verified annual income for applicant APP-0251,APP-0251_income_proof.txt,APP-0251_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0251,loan_amount,requested loan amount for applicant APP-0251,APP-0251_loan_application.txt,APP-0251_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0251,credit_score,credit score for applicant APP-0251,APP-0251_credit_report.txt,APP-0251_credit_report.txt,0.031319,1,7.0,1,True,True,True
+APP-0252,income,verified annual income for applicant APP-0252,APP-0252_income_proof.txt,APP-0252_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0252,loan_amount,requested loan amount for applicant APP-0252,APP-0252_loan_application.txt,APP-0252_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0252,credit_score,credit score for applicant APP-0252,APP-0252_credit_report.txt,APP-0252_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0253,income,verified annual income for applicant APP-0253,APP-0253_income_proof.txt,APP-0253_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0253,loan_amount,requested loan amount for applicant APP-0253,APP-0253_loan_application.txt,APP-0253_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0253,credit_score,credit score for applicant APP-0253,APP-0253_credit_report.txt,APP-0253_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0254,income,verified annual income for applicant APP-0254,APP-0254_income_proof.txt,APP-0254_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0254,loan_amount,requested loan amount for applicant APP-0254,APP-0254_loan_application.txt,APP-0254_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0254,credit_score,credit score for applicant APP-0254,APP-0254_credit_report.txt,APP-0254_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0255,income,verified annual income for applicant APP-0255,APP-0255_income_proof.txt,APP-0255_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0255,loan_amount,requested loan amount for applicant APP-0255,APP-0255_loan_application.txt,APP-0255_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0255,credit_score,credit score for applicant APP-0255,APP-0255_credit_report.txt,APP-0255_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0256,income,verified annual income for applicant APP-0256,APP-0256_income_proof.txt,APP-0256_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0256,loan_amount,requested loan amount for applicant APP-0256,APP-0256_loan_application.txt,APP-0256_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0256,credit_score,credit score for applicant APP-0256,APP-0256_credit_report.txt,APP-0256_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0257,income,verified annual income for applicant APP-0257,APP-0257_income_proof.txt,APP-0257_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0257,loan_amount,requested loan amount for applicant APP-0257,APP-0257_loan_application.txt,APP-0257_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0257,credit_score,credit score for applicant APP-0257,APP-0257_credit_report.txt,APP-0257_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0258,income,verified annual income for applicant APP-0258,APP-0258_income_proof.txt,APP-0258_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0258,loan_amount,requested loan amount for applicant APP-0258,APP-0258_loan_application.txt,APP-0258_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0258,credit_score,credit score for applicant APP-0258,APP-0258_credit_report.txt,APP-0258_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0259,income,verified annual income for applicant APP-0259,APP-0259_income_proof.txt,APP-0259_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0259,loan_amount,requested loan amount for applicant APP-0259,APP-0259_loan_application.txt,APP-0259_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0259,credit_score,credit score for applicant APP-0259,APP-0259_credit_report.txt,APP-0259_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0260,income,verified annual income for applicant APP-0260,APP-0260_income_proof.txt,APP-0260_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0260,loan_amount,requested loan amount for applicant APP-0260,APP-0260_loan_application.txt,APP-0260_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0260,credit_score,credit score for applicant APP-0260,APP-0260_credit_report.txt,APP-0260_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0261,income,verified annual income for applicant APP-0261,APP-0261_income_proof.txt,APP-0261_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0261,loan_amount,requested loan amount for applicant APP-0261,APP-0261_loan_application.txt,APP-0261_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0261,credit_score,credit score for applicant APP-0261,APP-0261_credit_report.txt,APP-0261_credit_report.txt,0.030886,1,9.0,1,True,True,True
+APP-0262,income,verified annual income for applicant APP-0262,APP-0262_income_proof.txt,APP-0262_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0262,loan_amount,requested loan amount for applicant APP-0262,APP-0262_loan_application.txt,APP-0262_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0262,credit_score,credit score for applicant APP-0262,APP-0262_credit_report.txt,APP-0262_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0263,income,verified annual income for applicant APP-0263,APP-0263_income_proof.txt,APP-0263_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0263,loan_amount,requested loan amount for applicant APP-0263,APP-0263_loan_application.txt,APP-0263_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0263,credit_score,credit score for applicant APP-0263,APP-0263_credit_report.txt,APP-0263_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0264,income,verified annual income for applicant APP-0264,APP-0264_income_proof.txt,APP-0264_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0264,loan_amount,requested loan amount for applicant APP-0264,APP-0264_loan_application.txt,APP-0264_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0264,credit_score,credit score for applicant APP-0264,APP-0264_credit_report.txt,APP-0264_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0265,income,verified annual income for applicant APP-0265,APP-0265_income_proof.txt,APP-0265_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0265,loan_amount,requested loan amount for applicant APP-0265,APP-0265_loan_application.txt,APP-0265_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0265,credit_score,credit score for applicant APP-0265,APP-0265_credit_report.txt,APP-0265_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0266,income,verified annual income for applicant APP-0266,APP-0266_income_proof.txt,APP-0266_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0266,loan_amount,requested loan amount for applicant APP-0266,APP-0266_loan_application.txt,APP-0266_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0266,credit_score,credit score for applicant APP-0266,APP-0266_credit_report.txt,APP-0266_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0267,income,verified annual income for applicant APP-0267,APP-0267_income_proof.txt,APP-0267_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0267,loan_amount,requested loan amount for applicant APP-0267,APP-0267_loan_application.txt,APP-0267_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0267,credit_score,credit score for applicant APP-0267,APP-0267_credit_report.txt,APP-0267_credit_report.txt,0.031099,1,8.0,1,True,True,True
+APP-0268,income,verified annual income for applicant APP-0268,APP-0268_income_proof.txt,APP-0268_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0268,loan_amount,requested loan amount for applicant APP-0268,APP-0268_loan_application.txt,APP-0268_loan_application.txt,0.030478,1,11.0,1,True,True,True
+APP-0268,credit_score,credit score for applicant APP-0268,APP-0268_credit_report.txt,APP-0268_credit_report.txt,0.031319,1,7.0,1,True,True,True
+APP-0269,income,verified annual income for applicant APP-0269,APP-0269_income_proof.txt,APP-0269_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0269,loan_amount,requested loan amount for applicant APP-0269,APP-0269_loan_application.txt,APP-0269_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0269,credit_score,credit score for applicant APP-0269,APP-0269_credit_report.txt,APP-0269_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0270,income,verified annual income for applicant APP-0270,APP-0270_income_proof.txt,APP-0270_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0270,loan_amount,requested loan amount for applicant APP-0270,APP-0270_loan_application.txt,APP-0270_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0270,credit_score,credit score for applicant APP-0270,APP-0270_credit_report.txt,APP-0270_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0271,income,verified annual income for applicant APP-0271,APP-0271_income_proof.txt,APP-0271_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0271,loan_amount,requested loan amount for applicant APP-0271,APP-0271_loan_application.txt,APP-0271_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0271,credit_score,credit score for applicant APP-0271,APP-0271_credit_report.txt,APP-0271_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0272,income,verified annual income for applicant APP-0272,APP-0272_income_proof.txt,APP-0272_income_proof.txt,0.028893,1,20.0,1,True,True,True
+APP-0272,loan_amount,requested loan amount for applicant APP-0272,APP-0272_loan_application.txt,APP-0272_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0272,credit_score,credit score for applicant APP-0272,APP-0272_credit_report.txt,APP-0272_credit_report.txt,0.030886,1,9.0,1,True,True,True
+APP-0273,income,verified annual income for applicant APP-0273,APP-0273_income_proof.txt,APP-0273_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0273,loan_amount,requested loan amount for applicant APP-0273,APP-0273_loan_application.txt,APP-0273_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0273,credit_score,credit score for applicant APP-0273,APP-0273_credit_report.txt,APP-0273_credit_report.txt,0.031778,1,5.0,1,True,True,True
+APP-0274,income,verified annual income for applicant APP-0274,APP-0274_income_proof.txt,APP-0274_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0274,loan_amount,requested loan amount for applicant APP-0274,APP-0274_loan_application.txt,APP-0274_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0274,credit_score,credit score for applicant APP-0274,APP-0274_credit_report.txt,APP-0274_credit_report.txt,0.02938,1,17.0,1,True,True,True
+APP-0275,income,verified annual income for applicant APP-0275,APP-0275_income_proof.txt,APP-0275_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0275,loan_amount,requested loan amount for applicant APP-0275,APP-0275_loan_application.txt,APP-0275_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0275,credit_score,credit score for applicant APP-0275,APP-0275_credit_report.txt,APP-0275_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0276,income,verified annual income for applicant APP-0276,APP-0276_income_proof.txt,APP-0276_income_proof.txt,0.030282,1,12.0,1,True,True,True
+APP-0276,loan_amount,requested loan amount for applicant APP-0276,APP-0276_loan_application.txt,APP-0276_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0276,credit_score,credit score for applicant APP-0276,APP-0276_credit_report.txt,APP-0276_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0277,income,verified annual income for applicant APP-0277,APP-0277_income_proof.txt,APP-0277_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0277,loan_amount,requested loan amount for applicant APP-0277,APP-0277_loan_application.txt,APP-0277_loan_application.txt,0.030886,1,9.0,1,True,True,True
+APP-0277,credit_score,credit score for applicant APP-0277,APP-0277_credit_report.txt,APP-0277_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0278,income,verified annual income for applicant APP-0278,APP-0278_income_proof.txt,APP-0278_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0278,loan_amount,requested loan amount for applicant APP-0278,APP-0278_loan_application.txt,APP-0278_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0278,credit_score,credit score for applicant APP-0278,APP-0278_credit_report.txt,APP-0278_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0279,income,verified annual income for applicant APP-0279,APP-0279_income_proof.txt,APP-0279_income_proof.txt,0.030092,1,13.0,1,True,True,True
+APP-0279,loan_amount,requested loan amount for applicant APP-0279,APP-0279_loan_application.txt,APP-0279_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0279,credit_score,credit score for applicant APP-0279,APP-0279_credit_report.txt,APP-0279_credit_report.txt,0.030282,1,12.0,1,True,True,True
+APP-0280,income,verified annual income for applicant APP-0280,APP-0280_income_proof.txt,APP-0280_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0280,loan_amount,requested loan amount for applicant APP-0280,APP-0280_loan_application.txt,APP-0280_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0280,credit_score,credit score for applicant APP-0280,APP-0280_credit_report.txt,APP-0280_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0281,income,verified annual income for applicant APP-0281,APP-0281_income_proof.txt,APP-0281_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0281,loan_amount,requested loan amount for applicant APP-0281,APP-0281_loan_application.txt,APP-0281_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0281,credit_score,credit score for applicant APP-0281,APP-0281_credit_report.txt,APP-0281_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0282,income,verified annual income for applicant APP-0282,APP-0282_income_proof.txt,APP-0282_income_proof.txt,0.030282,1,12.0,1,True,True,True
+APP-0282,loan_amount,requested loan amount for applicant APP-0282,APP-0282_loan_application.txt,APP-0282_loan_application.txt,0.029907,1,14.0,1,True,True,True
+APP-0282,credit_score,credit score for applicant APP-0282,APP-0282_credit_report.txt,APP-0282_credit_report.txt,0.031778,1,5.0,1,True,True,True
+APP-0283,income,verified annual income for applicant APP-0283,APP-0283_income_proof.txt,APP-0283_income_proof.txt,0.029551,1,16.0,1,True,True,True
+APP-0283,loan_amount,requested loan amount for applicant APP-0283,APP-0283_loan_application.txt,APP-0283_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0283,credit_score,credit score for applicant APP-0283,APP-0283_credit_report.txt,APP-0283_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0284,income,verified annual income for applicant APP-0284,APP-0284_income_proof.txt,APP-0284_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0284,loan_amount,requested loan amount for applicant APP-0284,APP-0284_loan_application.txt,APP-0284_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0284,credit_score,credit score for applicant APP-0284,APP-0284_credit_report.txt,APP-0284_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0285,income,verified annual income for applicant APP-0285,APP-0285_income_proof.txt,APP-0285_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0285,loan_amount,requested loan amount for applicant APP-0285,APP-0285_loan_application.txt,APP-0285_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0285,credit_score,credit score for applicant APP-0285,APP-0285_credit_report.txt,APP-0285_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0286,income,verified annual income for applicant APP-0286,APP-0286_income_proof.txt,APP-0286_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0286,loan_amount,requested loan amount for applicant APP-0286,APP-0286_loan_application.txt,APP-0286_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0286,credit_score,credit score for applicant APP-0286,APP-0286_credit_report.txt,APP-0286_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0287,income,verified annual income for applicant APP-0287,APP-0287_income_proof.txt,APP-0287_income_proof.txt,0.029551,1,16.0,1,True,True,True
+APP-0287,loan_amount,requested loan amount for applicant APP-0287,APP-0287_loan_application.txt,APP-0287_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0287,credit_score,credit score for applicant APP-0287,APP-0287_credit_report.txt,APP-0287_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0288,income,verified annual income for applicant APP-0288,APP-0288_income_proof.txt,APP-0288_income_proof.txt,0.030282,1,12.0,1,True,True,True
+APP-0288,loan_amount,requested loan amount for applicant APP-0288,APP-0288_loan_application.txt,APP-0288_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0288,credit_score,credit score for applicant APP-0288,APP-0288_credit_report.txt,APP-0288_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0289,income,verified annual income for applicant APP-0289,APP-0289_income_proof.txt,APP-0289_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0289,loan_amount,requested loan amount for applicant APP-0289,APP-0289_loan_application.txt,APP-0289_loan_application.txt,0.029214,1,18.0,1,True,True,True
+APP-0289,credit_score,credit score for applicant APP-0289,APP-0289_credit_report.txt,APP-0289_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0290,income,verified annual income for applicant APP-0290,APP-0290_income_proof.txt,APP-0290_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0290,loan_amount,requested loan amount for applicant APP-0290,APP-0290_loan_application.txt,APP-0290_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0290,credit_score,credit score for applicant APP-0290,APP-0290_credit_report.txt,APP-0290_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0291,income,verified annual income for applicant APP-0291,APP-0291_income_proof.txt,APP-0291_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0291,loan_amount,requested loan amount for applicant APP-0291,APP-0291_loan_application.txt,APP-0291_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0291,credit_score,credit score for applicant APP-0291,APP-0291_credit_report.txt,APP-0291_credit_report.txt,0.031545,1,6.0,1,True,True,True
+APP-0292,income,verified annual income for applicant APP-0292,APP-0292_income_proof.txt,APP-0292_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0292,loan_amount,requested loan amount for applicant APP-0292,APP-0292_loan_application.txt,APP-0292_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0292,credit_score,credit score for applicant APP-0292,APP-0292_credit_report.txt,APP-0292_credit_report.txt,0.031099,1,8.0,1,True,True,True
+APP-0293,income,verified annual income for applicant APP-0293,APP-0293_income_proof.txt,APP-0293_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0293,loan_amount,requested loan amount for applicant APP-0293,APP-0293_loan_application.txt,APP-0293_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0293,credit_score,credit score for applicant APP-0293,APP-0293_credit_report.txt,APP-0293_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0294,income,verified annual income for applicant APP-0294,APP-0294_income_proof.txt,APP-0294_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0294,loan_amount,requested loan amount for applicant APP-0294,APP-0294_loan_application.txt,APP-0294_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0294,credit_score,credit score for applicant APP-0294,APP-0294_credit_report.txt,APP-0294_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0295,income,verified annual income for applicant APP-0295,APP-0295_income_proof.txt,APP-0295_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0295,loan_amount,requested loan amount for applicant APP-0295,APP-0295_loan_application.txt,APP-0295_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0295,credit_score,credit score for applicant APP-0295,APP-0295_credit_report.txt,APP-0295_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0296,income,verified annual income for applicant APP-0296,APP-0296_income_proof.txt,APP-0296_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0296,loan_amount,requested loan amount for applicant APP-0296,APP-0296_loan_application.txt,APP-0296_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0296,credit_score,credit score for applicant APP-0296,APP-0296_credit_report.txt,APP-0296_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0297,income,verified annual income for applicant APP-0297,APP-0297_income_proof.txt,APP-0297_income_proof.txt,0.030478,1,11.0,1,True,True,True
+APP-0297,loan_amount,requested loan amount for applicant APP-0297,APP-0297_loan_application.txt,APP-0297_loan_application.txt,0.031099,1,8.0,1,True,True,True
+APP-0297,credit_score,credit score for applicant APP-0297,APP-0297_credit_report.txt,APP-0297_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0298,income,verified annual income for applicant APP-0298,APP-0298_income_proof.txt,APP-0298_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0298,loan_amount,requested loan amount for applicant APP-0298,APP-0298_loan_application.txt,APP-0298_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0298,credit_score,credit score for applicant APP-0298,APP-0298_credit_report.txt,APP-0298_credit_report.txt,0.030092,1,13.0,1,True,True,True
+APP-0299,income,verified annual income for applicant APP-0299,APP-0299_income_proof.txt,APP-0299_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0299,loan_amount,requested loan amount for applicant APP-0299,APP-0299_loan_application.txt,APP-0299_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0299,credit_score,credit score for applicant APP-0299,APP-0299_credit_report.txt,APP-0299_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0300,income,verified annual income for applicant APP-0300,APP-0300_income_proof.txt,APP-0300_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0300,loan_amount,requested loan amount for applicant APP-0300,APP-0300_loan_application.txt,APP-0300_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0300,credit_score,credit score for applicant APP-0300,APP-0300_credit_report.txt,APP-0300_credit_report.txt,0.031545,1,6.0,1,True,True,True
+APP-0301,income,verified annual income for applicant APP-0301,APP-0301_income_proof.txt,APP-0301_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0301,loan_amount,requested loan amount for applicant APP-0301,APP-0301_loan_application.txt,APP-0301_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0301,credit_score,credit score for applicant APP-0301,APP-0301_credit_report.txt,APP-0301_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0302,income,verified annual income for applicant APP-0302,APP-0302_income_proof.txt,APP-0302_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0302,loan_amount,requested loan amount for applicant APP-0302,APP-0302_loan_application.txt,APP-0302_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0302,credit_score,credit score for applicant APP-0302,APP-0302_credit_report.txt,APP-0302_credit_report.txt,0.031545,1,6.0,1,True,True,True
+APP-0303,income,verified annual income for applicant APP-0303,APP-0303_income_proof.txt,APP-0303_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0303,loan_amount,requested loan amount for applicant APP-0303,APP-0303_loan_application.txt,APP-0303_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0303,credit_score,credit score for applicant APP-0303,APP-0303_credit_report.txt,APP-0303_credit_report.txt,0.029727,1,15.0,1,True,True,True
+APP-0304,income,verified annual income for applicant APP-0304,APP-0304_income_proof.txt,APP-0304_income_proof.txt,0.031545,1,6.0,1,True,True,True
+APP-0304,loan_amount,requested loan amount for applicant APP-0304,APP-0304_loan_application.txt,APP-0304_loan_application.txt,0.031319,1,7.0,1,True,True,True
+APP-0304,credit_score,credit score for applicant APP-0304,APP-0304_credit_report.txt,APP-0304_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0305,income,verified annual income for applicant APP-0305,APP-0305_income_proof.txt,APP-0305_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0305,loan_amount,requested loan amount for applicant APP-0305,APP-0305_loan_application.txt,APP-0015_loan_application.txt,0.027072,17,11.0,2,False,True,True
+APP-0305,credit_score,credit score for applicant APP-0305,APP-0305_credit_report.txt,APP-0305_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0306,income,verified annual income for applicant APP-0306,APP-0306_income_proof.txt,APP-0306_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0306,loan_amount,requested loan amount for applicant APP-0306,APP-0306_loan_application.txt,APP-0306_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0306,credit_score,credit score for applicant APP-0306,APP-0306_credit_report.txt,APP-0306_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0307,income,verified annual income for applicant APP-0307,APP-0307_income_proof.txt,APP-0307_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0307,loan_amount,requested loan amount for applicant APP-0307,APP-0307_loan_application.txt,APP-0307_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0307,credit_score,credit score for applicant APP-0307,APP-0307_credit_report.txt,APP-0307_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0308,income,verified annual income for applicant APP-0308,APP-0308_income_proof.txt,APP-0308_income_proof.txt,0.016393,1,,1,True,True,True
+APP-0308,loan_amount,requested loan amount for applicant APP-0308,APP-0308_loan_application.txt,APP-0308_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0308,credit_score,credit score for applicant APP-0308,APP-0308_credit_report.txt,APP-0308_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0309,income,verified annual income for applicant APP-0309,APP-0309_income_proof.txt,APP-0309_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0309,loan_amount,requested loan amount for applicant APP-0309,APP-0309_loan_application.txt,APP-0309_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0309,credit_score,credit score for applicant APP-0309,APP-0309_credit_report.txt,APP-0309_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0310,income,verified annual income for applicant APP-0310,APP-0310_income_proof.txt,APP-0310_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0310,loan_amount,requested loan amount for applicant APP-0310,APP-0310_loan_application.txt,APP-0310_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0310,credit_score,credit score for applicant APP-0310,APP-0310_credit_report.txt,APP-0310_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0311,income,verified annual income for applicant APP-0311,APP-0311_income_proof.txt,APP-0311_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0311,loan_amount,requested loan amount for applicant APP-0311,APP-0311_loan_application.txt,APP-0311_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0311,credit_score,credit score for applicant APP-0311,APP-0311_credit_report.txt,APP-0311_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0312,income,verified annual income for applicant APP-0312,APP-0312_income_proof.txt,APP-0312_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0312,loan_amount,requested loan amount for applicant APP-0312,APP-0312_loan_application.txt,APP-0312_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0312,credit_score,credit score for applicant APP-0312,APP-0312_credit_report.txt,APP-0312_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0313,income,verified annual income for applicant APP-0313,APP-0313_income_proof.txt,APP-0313_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0313,loan_amount,requested loan amount for applicant APP-0313,APP-0313_loan_application.txt,APP-0313_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0313,credit_score,credit score for applicant APP-0313,APP-0313_credit_report.txt,APP-0313_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0314,income,verified annual income for applicant APP-0314,APP-0314_income_proof.txt,APP-0314_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0314,loan_amount,requested loan amount for applicant APP-0314,APP-0314_loan_application.txt,APP-0314_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0314,credit_score,credit score for applicant APP-0314,APP-0314_credit_report.txt,APP-0314_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0315,income,verified annual income for applicant APP-0315,APP-0315_income_proof.txt,APP-0315_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0315,loan_amount,requested loan amount for applicant APP-0315,APP-0315_loan_application.txt,APP-0315_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0315,credit_score,credit score for applicant APP-0315,APP-0315_credit_report.txt,APP-0315_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0316,income,verified annual income for applicant APP-0316,APP-0316_income_proof.txt,APP-0316_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0316,loan_amount,requested loan amount for applicant APP-0316,APP-0316_loan_application.txt,APP-0316_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0316,credit_score,credit score for applicant APP-0316,APP-0316_credit_report.txt,APP-0316_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0317,income,verified annual income for applicant APP-0317,APP-0317_income_proof.txt,APP-0317_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0317,loan_amount,requested loan amount for applicant APP-0317,APP-0317_loan_application.txt,APP-0317_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0317,credit_score,credit score for applicant APP-0317,APP-0317_credit_report.txt,APP-0317_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0318,income,verified annual income for applicant APP-0318,APP-0318_income_proof.txt,APP-0318_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0318,loan_amount,requested loan amount for applicant APP-0318,APP-0318_loan_application.txt,APP-0318_loan_application.txt,0.031778,1,5.0,1,True,True,True
+APP-0318,credit_score,credit score for applicant APP-0318,APP-0318_credit_report.txt,APP-0318_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0319,income,verified annual income for applicant APP-0319,APP-0319_income_proof.txt,APP-0319_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0319,loan_amount,requested loan amount for applicant APP-0319,APP-0319_loan_application.txt,APP-0319_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0319,credit_score,credit score for applicant APP-0319,APP-0319_credit_report.txt,APP-0319_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0320,income,verified annual income for applicant APP-0320,APP-0320_income_proof.txt,APP-0320_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0320,loan_amount,requested loan amount for applicant APP-0320,APP-0320_loan_application.txt,APP-0320_loan_application.txt,0.031099,1,8.0,1,True,True,True
+APP-0320,credit_score,credit score for applicant APP-0320,APP-0320_credit_report.txt,APP-0320_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0321,income,verified annual income for applicant APP-0321,APP-0321_income_proof.txt,APP-0321_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0321,loan_amount,requested loan amount for applicant APP-0321,APP-0321_loan_application.txt,APP-0321_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0321,credit_score,credit score for applicant APP-0321,APP-0321_credit_report.txt,APP-0321_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0322,income,verified annual income for applicant APP-0322,APP-0322_income_proof.txt,APP-0322_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0322,loan_amount,requested loan amount for applicant APP-0322,APP-0322_loan_application.txt,APP-0322_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0322,credit_score,credit score for applicant APP-0322,APP-0322_credit_report.txt,APP-0322_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0323,income,verified annual income for applicant APP-0323,APP-0323_income_proof.txt,APP-0323_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0323,loan_amount,requested loan amount for applicant APP-0323,APP-0323_loan_application.txt,APP-0323_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0323,credit_score,credit score for applicant APP-0323,APP-0323_credit_report.txt,APP-0323_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0324,income,verified annual income for applicant APP-0324,APP-0324_income_proof.txt,APP-0324_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0324,loan_amount,requested loan amount for applicant APP-0324,APP-0324_loan_application.txt,APP-0324_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0324,credit_score,credit score for applicant APP-0324,APP-0324_credit_report.txt,APP-0324_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0325,income,verified annual income for applicant APP-0325,APP-0325_income_proof.txt,APP-0325_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0325,loan_amount,requested loan amount for applicant APP-0325,APP-0325_loan_application.txt,APP-0325_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0325,credit_score,credit score for applicant APP-0325,APP-0325_credit_report.txt,APP-0325_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0326,income,verified annual income for applicant APP-0326,APP-0326_income_proof.txt,APP-0326_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0326,loan_amount,requested loan amount for applicant APP-0326,APP-0326_loan_application.txt,APP-0326_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0326,credit_score,credit score for applicant APP-0326,APP-0326_credit_report.txt,APP-0326_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0327,income,verified annual income for applicant APP-0327,APP-0327_income_proof.txt,APP-0327_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0327,loan_amount,requested loan amount for applicant APP-0327,APP-0327_loan_application.txt,APP-0327_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0327,credit_score,credit score for applicant APP-0327,APP-0327_credit_report.txt,APP-0327_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0328,income,verified annual income for applicant APP-0328,APP-0328_income_proof.txt,APP-0328_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0328,loan_amount,requested loan amount for applicant APP-0328,APP-0328_loan_application.txt,APP-0328_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0328,credit_score,credit score for applicant APP-0328,APP-0328_credit_report.txt,APP-0328_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0329,income,verified annual income for applicant APP-0329,APP-0329_income_proof.txt,APP-0329_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0329,loan_amount,requested loan amount for applicant APP-0329,APP-0329_loan_application.txt,APP-0329_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0329,credit_score,credit score for applicant APP-0329,APP-0329_credit_report.txt,APP-0329_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0330,income,verified annual income for applicant APP-0330,APP-0330_income_proof.txt,APP-0330_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0330,loan_amount,requested loan amount for applicant APP-0330,APP-0330_loan_application.txt,APP-0330_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0330,credit_score,credit score for applicant APP-0330,APP-0330_credit_report.txt,APP-0330_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0331,income,verified annual income for applicant APP-0331,APP-0331_income_proof.txt,APP-0331_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0331,loan_amount,requested loan amount for applicant APP-0331,APP-0331_loan_application.txt,APP-0331_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0331,credit_score,credit score for applicant APP-0331,APP-0331_credit_report.txt,APP-0331_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0332,income,verified annual income for applicant APP-0332,APP-0332_income_proof.txt,APP-0332_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0332,loan_amount,requested loan amount for applicant APP-0332,APP-0332_loan_application.txt,APP-0332_loan_application.txt,0.02938,1,17.0,1,True,True,True
+APP-0332,credit_score,credit score for applicant APP-0332,APP-0332_credit_report.txt,APP-0332_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0333,income,verified annual income for applicant APP-0333,APP-0333_income_proof.txt,APP-0333_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0333,loan_amount,requested loan amount for applicant APP-0333,APP-0333_loan_application.txt,APP-0333_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0333,credit_score,credit score for applicant APP-0333,APP-0333_credit_report.txt,APP-0333_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0334,income,verified annual income for applicant APP-0334,APP-0334_income_proof.txt,APP-0334_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0334,loan_amount,requested loan amount for applicant APP-0334,APP-0334_loan_application.txt,APP-0334_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0334,credit_score,credit score for applicant APP-0334,APP-0334_credit_report.txt,APP-0334_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0335,income,verified annual income for applicant APP-0335,APP-0335_income_proof.txt,APP-0335_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0335,loan_amount,requested loan amount for applicant APP-0335,APP-0335_loan_application.txt,APP-0335_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0335,credit_score,credit score for applicant APP-0335,APP-0335_credit_report.txt,APP-0335_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0336,income,verified annual income for applicant APP-0336,APP-0336_income_proof.txt,APP-0336_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0336,loan_amount,requested loan amount for applicant APP-0336,APP-0336_loan_application.txt,APP-0336_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0336,credit_score,credit score for applicant APP-0336,APP-0336_credit_report.txt,APP-0336_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0337,income,verified annual income for applicant APP-0337,APP-0337_income_proof.txt,APP-0337_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0337,loan_amount,requested loan amount for applicant APP-0337,APP-0337_loan_application.txt,APP-0337_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0337,credit_score,credit score for applicant APP-0337,APP-0337_credit_report.txt,APP-0337_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0338,income,verified annual income for applicant APP-0338,APP-0338_income_proof.txt,APP-0338_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0338,loan_amount,requested loan amount for applicant APP-0338,APP-0338_loan_application.txt,APP-0338_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0338,credit_score,credit score for applicant APP-0338,APP-0338_credit_report.txt,APP-0338_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0339,income,verified annual income for applicant APP-0339,APP-0339_income_proof.txt,APP-0339_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0339,loan_amount,requested loan amount for applicant APP-0339,APP-0339_loan_application.txt,APP-0339_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0339,credit_score,credit score for applicant APP-0339,APP-0339_credit_report.txt,APP-0339_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0340,income,verified annual income for applicant APP-0340,APP-0340_income_proof.txt,APP-0340_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0340,loan_amount,requested loan amount for applicant APP-0340,APP-0340_loan_application.txt,APP-0340_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0340,credit_score,credit score for applicant APP-0340,APP-0340_credit_report.txt,APP-0340_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0341,income,verified annual income for applicant APP-0341,APP-0341_income_proof.txt,APP-0341_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0341,loan_amount,requested loan amount for applicant APP-0341,APP-0341_loan_application.txt,APP-0341_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0341,credit_score,credit score for applicant APP-0341,APP-0341_credit_report.txt,APP-0341_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0342,income,verified annual income for applicant APP-0342,APP-0342_income_proof.txt,APP-0342_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0342,loan_amount,requested loan amount for applicant APP-0342,APP-0342_loan_application.txt,APP-0342_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0342,credit_score,credit score for applicant APP-0342,APP-0342_credit_report.txt,APP-0342_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0343,income,verified annual income for applicant APP-0343,APP-0343_income_proof.txt,APP-0343_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0343,loan_amount,requested loan amount for applicant APP-0343,APP-0343_loan_application.txt,APP-0343_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0343,credit_score,credit score for applicant APP-0343,APP-0343_credit_report.txt,APP-0343_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0344,income,verified annual income for applicant APP-0344,APP-0344_income_proof.txt,APP-0344_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0344,loan_amount,requested loan amount for applicant APP-0344,APP-0344_loan_application.txt,APP-0344_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0344,credit_score,credit score for applicant APP-0344,APP-0344_credit_report.txt,APP-0344_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0345,income,verified annual income for applicant APP-0345,APP-0345_income_proof.txt,APP-0345_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0345,loan_amount,requested loan amount for applicant APP-0345,APP-0345_loan_application.txt,APP-0345_loan_application.txt,0.02938,1,17.0,1,True,True,True
+APP-0345,credit_score,credit score for applicant APP-0345,APP-0345_credit_report.txt,APP-0345_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0346,income,verified annual income for applicant APP-0346,APP-0346_income_proof.txt,APP-0346_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0346,loan_amount,requested loan amount for applicant APP-0346,APP-0346_loan_application.txt,APP-0346_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0346,credit_score,credit score for applicant APP-0346,APP-0346_credit_report.txt,APP-0346_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0347,income,verified annual income for applicant APP-0347,APP-0347_income_proof.txt,APP-0347_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0347,loan_amount,requested loan amount for applicant APP-0347,APP-0347_loan_application.txt,APP-0347_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0347,credit_score,credit score for applicant APP-0347,APP-0347_credit_report.txt,APP-0347_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0348,income,verified annual income for applicant APP-0348,APP-0348_income_proof.txt,APP-0348_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0348,loan_amount,requested loan amount for applicant APP-0348,APP-0348_loan_application.txt,APP-0348_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0348,credit_score,credit score for applicant APP-0348,APP-0348_credit_report.txt,APP-0348_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0349,income,verified annual income for applicant APP-0349,APP-0349_income_proof.txt,APP-0349_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0349,loan_amount,requested loan amount for applicant APP-0349,APP-0349_loan_application.txt,APP-0349_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0349,credit_score,credit score for applicant APP-0349,APP-0349_credit_report.txt,APP-0349_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0350,income,verified annual income for applicant APP-0350,APP-0350_income_proof.txt,APP-0350_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0350,loan_amount,requested loan amount for applicant APP-0350,APP-0350_loan_application.txt,APP-0350_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0350,credit_score,credit score for applicant APP-0350,APP-0350_credit_report.txt,APP-0350_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0351,income,verified annual income for applicant APP-0351,APP-0351_income_proof.txt,APP-0351_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0351,loan_amount,requested loan amount for applicant APP-0351,APP-0351_loan_application.txt,APP-0351_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0351,credit_score,credit score for applicant APP-0351,APP-0351_credit_report.txt,APP-0351_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0352,income,verified annual income for applicant APP-0352,APP-0352_income_proof.txt,APP-0352_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0352,loan_amount,requested loan amount for applicant APP-0352,APP-0352_loan_application.txt,APP-0352_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0352,credit_score,credit score for applicant APP-0352,APP-0352_credit_report.txt,APP-0352_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0353,income,verified annual income for applicant APP-0353,APP-0353_income_proof.txt,APP-0353_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0353,loan_amount,requested loan amount for applicant APP-0353,APP-0353_loan_application.txt,APP-0353_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0353,credit_score,credit score for applicant APP-0353,APP-0353_credit_report.txt,APP-0353_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0354,income,verified annual income for applicant APP-0354,APP-0354_income_proof.txt,APP-0354_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0354,loan_amount,requested loan amount for applicant APP-0354,APP-0354_loan_application.txt,APP-0354_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0354,credit_score,credit score for applicant APP-0354,APP-0354_credit_report.txt,APP-0354_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0355,income,verified annual income for applicant APP-0355,APP-0355_income_proof.txt,APP-0355_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0355,loan_amount,requested loan amount for applicant APP-0355,APP-0355_loan_application.txt,APP-0355_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0355,credit_score,credit score for applicant APP-0355,APP-0355_credit_report.txt,APP-0355_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0356,income,verified annual income for applicant APP-0356,APP-0356_income_proof.txt,APP-0356_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0356,loan_amount,requested loan amount for applicant APP-0356,APP-0356_loan_application.txt,APP-0356_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0356,credit_score,credit score for applicant APP-0356,APP-0356_credit_report.txt,APP-0356_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0357,income,verified annual income for applicant APP-0357,APP-0357_income_proof.txt,APP-0357_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0357,loan_amount,requested loan amount for applicant APP-0357,APP-0357_loan_application.txt,APP-0357_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0357,credit_score,credit score for applicant APP-0357,APP-0357_credit_report.txt,APP-0357_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0358,income,verified annual income for applicant APP-0358,APP-0358_income_proof.txt,APP-0358_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0358,loan_amount,requested loan amount for applicant APP-0358,APP-0358_loan_application.txt,APP-0358_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0358,credit_score,credit score for applicant APP-0358,APP-0358_credit_report.txt,APP-0358_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0359,income,verified annual income for applicant APP-0359,APP-0359_income_proof.txt,APP-0359_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0359,loan_amount,requested loan amount for applicant APP-0359,APP-0359_loan_application.txt,APP-0359_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0359,credit_score,credit score for applicant APP-0359,APP-0359_credit_report.txt,APP-0359_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0360,income,verified annual income for applicant APP-0360,APP-0360_income_proof.txt,APP-0360_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0360,loan_amount,requested loan amount for applicant APP-0360,APP-0360_loan_application.txt,APP-0360_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0360,credit_score,credit score for applicant APP-0360,APP-0360_credit_report.txt,APP-0360_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0361,income,verified annual income for applicant APP-0361,APP-0361_income_proof.txt,APP-0361_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0361,loan_amount,requested loan amount for applicant APP-0361,APP-0361_loan_application.txt,APP-0361_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0361,credit_score,credit score for applicant APP-0361,APP-0361_credit_report.txt,APP-0361_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0362,income,verified annual income for applicant APP-0362,APP-0362_income_proof.txt,APP-0362_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0362,loan_amount,requested loan amount for applicant APP-0362,APP-0362_loan_application.txt,APP-0362_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0362,credit_score,credit score for applicant APP-0362,APP-0362_credit_report.txt,APP-0362_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0363,income,verified annual income for applicant APP-0363,APP-0363_income_proof.txt,APP-0363_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0363,loan_amount,requested loan amount for applicant APP-0363,APP-0363_loan_application.txt,APP-0363_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0363,credit_score,credit score for applicant APP-0363,APP-0363_credit_report.txt,APP-0363_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0364,income,verified annual income for applicant APP-0364,APP-0364_income_proof.txt,APP-0364_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0364,loan_amount,requested loan amount for applicant APP-0364,APP-0364_loan_application.txt,APP-0364_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0364,credit_score,credit score for applicant APP-0364,APP-0364_credit_report.txt,APP-0364_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0365,income,verified annual income for applicant APP-0365,APP-0365_income_proof.txt,APP-0365_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0365,loan_amount,requested loan amount for applicant APP-0365,APP-0365_loan_application.txt,APP-0365_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0365,credit_score,credit score for applicant APP-0365,APP-0365_credit_report.txt,APP-0365_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0366,income,verified annual income for applicant APP-0366,APP-0366_income_proof.txt,APP-0366_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0366,loan_amount,requested loan amount for applicant APP-0366,APP-0366_loan_application.txt,APP-0366_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0366,credit_score,credit score for applicant APP-0366,APP-0366_credit_report.txt,APP-0366_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0367,income,verified annual income for applicant APP-0367,APP-0367_income_proof.txt,APP-0367_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0367,loan_amount,requested loan amount for applicant APP-0367,APP-0367_loan_application.txt,APP-0367_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0367,credit_score,credit score for applicant APP-0367,APP-0367_credit_report.txt,APP-0367_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0368,income,verified annual income for applicant APP-0368,APP-0368_income_proof.txt,APP-0368_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0368,loan_amount,requested loan amount for applicant APP-0368,APP-0368_loan_application.txt,APP-0368_loan_application.txt,0.031545,1,6.0,1,True,True,True
+APP-0368,credit_score,credit score for applicant APP-0368,APP-0368_credit_report.txt,APP-0368_credit_report.txt,0.031778,1,5.0,1,True,True,True
+APP-0369,income,verified annual income for applicant APP-0369,APP-0369_income_proof.txt,APP-0369_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0369,loan_amount,requested loan amount for applicant APP-0369,APP-0369_loan_application.txt,APP-0369_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0369,credit_score,credit score for applicant APP-0369,APP-0369_credit_report.txt,APP-0369_credit_report.txt,0.030886,1,9.0,1,True,True,True
+APP-0370,income,verified annual income for applicant APP-0370,APP-0370_income_proof.txt,APP-0370_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0370,loan_amount,requested loan amount for applicant APP-0370,APP-0370_loan_application.txt,APP-0370_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0370,credit_score,credit score for applicant APP-0370,APP-0370_credit_report.txt,APP-0370_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0371,income,verified annual income for applicant APP-0371,APP-0371_income_proof.txt,APP-0371_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0371,loan_amount,requested loan amount for applicant APP-0371,APP-0371_loan_application.txt,APP-0371_loan_application.txt,0.030282,1,12.0,1,True,True,True
+APP-0371,credit_score,credit score for applicant APP-0371,APP-0371_credit_report.txt,APP-0371_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0372,income,verified annual income for applicant APP-0372,APP-0372_income_proof.txt,APP-0372_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0372,loan_amount,requested loan amount for applicant APP-0372,APP-0372_loan_application.txt,APP-0372_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0372,credit_score,credit score for applicant APP-0372,APP-0372_credit_report.txt,APP-0372_credit_report.txt,0.031319,1,7.0,1,True,True,True
+APP-0373,income,verified annual income for applicant APP-0373,APP-0373_income_proof.txt,APP-0373_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0373,loan_amount,requested loan amount for applicant APP-0373,APP-0373_loan_application.txt,APP-0373_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0373,credit_score,credit score for applicant APP-0373,APP-0373_credit_report.txt,APP-0373_credit_report.txt,0.030478,1,11.0,1,True,True,True
+APP-0374,income,verified annual income for applicant APP-0374,APP-0374_income_proof.txt,APP-0374_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0374,loan_amount,requested loan amount for applicant APP-0374,APP-0374_loan_application.txt,APP-0374_loan_application.txt,0.031319,1,7.0,1,True,True,True
+APP-0374,credit_score,credit score for applicant APP-0374,APP-0374_credit_report.txt,APP-0374_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0375,income,verified annual income for applicant APP-0375,APP-0375_income_proof.txt,APP-0375_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0375,loan_amount,requested loan amount for applicant APP-0375,APP-0375_loan_application.txt,APP-0375_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0375,credit_score,credit score for applicant APP-0375,APP-0375_credit_report.txt,APP-0375_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0376,income,verified annual income for applicant APP-0376,APP-0376_income_proof.txt,APP-0376_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0376,loan_amount,requested loan amount for applicant APP-0376,APP-0376_loan_application.txt,APP-0376_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0376,credit_score,credit score for applicant APP-0376,APP-0376_credit_report.txt,APP-0376_credit_report.txt,0.030478,1,11.0,1,True,True,True
+APP-0377,income,verified annual income for applicant APP-0377,APP-0377_income_proof.txt,APP-0377_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0377,loan_amount,requested loan amount for applicant APP-0377,APP-0377_loan_application.txt,APP-0377_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0377,credit_score,credit score for applicant APP-0377,APP-0377_credit_report.txt,APP-0377_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0378,income,verified annual income for applicant APP-0378,APP-0378_income_proof.txt,APP-0378_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0378,loan_amount,requested loan amount for applicant APP-0378,APP-0378_loan_application.txt,APP-0378_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0378,credit_score,credit score for applicant APP-0378,APP-0378_credit_report.txt,APP-0378_credit_report.txt,0.032018,1,4.0,1,True,True,True
+APP-0379,income,verified annual income for applicant APP-0379,APP-0379_income_proof.txt,APP-0379_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0379,loan_amount,requested loan amount for applicant APP-0379,APP-0379_loan_application.txt,APP-0379_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0379,credit_score,credit score for applicant APP-0379,APP-0379_credit_report.txt,APP-0379_credit_report.txt,0.029551,1,16.0,1,True,True,True
+APP-0380,income,verified annual income for applicant APP-0380,APP-0380_income_proof.txt,APP-0380_income_proof.txt,0.031099,1,8.0,1,True,True,True
+APP-0380,loan_amount,requested loan amount for applicant APP-0380,APP-0380_loan_application.txt,APP-0380_loan_application.txt,0.030282,1,12.0,1,True,True,True
+APP-0380,credit_score,credit score for applicant APP-0380,APP-0380_credit_report.txt,APP-0380_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0381,income,verified annual income for applicant APP-0381,APP-0381_income_proof.txt,APP-0381_income_proof.txt,0.031778,1,5.0,1,True,True,True
+APP-0381,loan_amount,requested loan amount for applicant APP-0381,APP-0381_loan_application.txt,APP-0381_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0381,credit_score,credit score for applicant APP-0381,APP-0381_credit_report.txt,APP-0381_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0382,income,verified annual income for applicant APP-0382,APP-0382_income_proof.txt,APP-0382_income_proof.txt,0.032018,1,4.0,1,True,True,True
+APP-0382,loan_amount,requested loan amount for applicant APP-0382,APP-0382_loan_application.txt,APP-0382_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0382,credit_score,credit score for applicant APP-0382,APP-0382_credit_report.txt,APP-0382_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0383,income,verified annual income for applicant APP-0383,APP-0383_income_proof.txt,APP-0383_income_proof.txt,0.031099,1,8.0,1,True,True,True
+APP-0383,loan_amount,requested loan amount for applicant APP-0383,APP-0383_loan_application.txt,APP-0383_loan_application.txt,0.030886,1,9.0,1,True,True,True
+APP-0383,credit_score,credit score for applicant APP-0383,APP-0383_credit_report.txt,APP-0383_credit_report.txt,0.032266,1,3.0,1,True,True,True
+APP-0384,income,verified annual income for applicant APP-0384,APP-0384_income_proof.txt,APP-0384_income_proof.txt,0.029907,1,14.0,1,True,True,True
+APP-0384,loan_amount,requested loan amount for applicant APP-0384,APP-0384_loan_application.txt,APP-0384_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0384,credit_score,credit score for applicant APP-0384,APP-0384_credit_report.txt,APP-0384_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0385,income,verified annual income for applicant APP-0385,APP-0385_income_proof.txt,APP-0385_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0385,loan_amount,requested loan amount for applicant APP-0385,APP-0385_loan_application.txt,APP-0385_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0385,credit_score,credit score for applicant APP-0385,APP-0385_credit_report.txt,APP-0385_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0386,income,verified annual income for applicant APP-0386,APP-0386_income_proof.txt,APP-0386_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0386,loan_amount,requested loan amount for applicant APP-0386,APP-0386_loan_application.txt,APP-0386_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0386,credit_score,credit score for applicant APP-0386,APP-0386_credit_report.txt,APP-0386_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0387,income,verified annual income for applicant APP-0387,APP-0387_income_proof.txt,APP-0387_income_proof.txt,0.02938,1,17.0,1,True,True,True
+APP-0387,loan_amount,requested loan amount for applicant APP-0387,APP-0387_loan_application.txt,APP-0387_loan_application.txt,0.029052,1,19.0,1,True,True,True
+APP-0387,credit_score,credit score for applicant APP-0387,APP-0387_credit_report.txt,APP-0387_credit_report.txt,0.030092,1,13.0,1,True,True,True
+APP-0388,income,verified annual income for applicant APP-0388,APP-0388_income_proof.txt,APP-0388_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0388,loan_amount,requested loan amount for applicant APP-0388,APP-0388_loan_application.txt,APP-0388_loan_application.txt,0.016393,1,,1,True,True,True
+APP-0388,credit_score,credit score for applicant APP-0388,APP-0388_credit_report.txt,APP-0388_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0389,income,verified annual income for applicant APP-0389,APP-0389_income_proof.txt,APP-0389_income_proof.txt,0.031099,1,8.0,1,True,True,True
+APP-0389,loan_amount,requested loan amount for applicant APP-0389,APP-0389_loan_application.txt,APP-0389_loan_application.txt,0.030282,1,12.0,1,True,True,True
+APP-0389,credit_score,credit score for applicant APP-0389,APP-0389_credit_report.txt,APP-0389_credit_report.txt,0.030092,1,13.0,1,True,True,True
+APP-0390,income,verified annual income for applicant APP-0390,APP-0390_income_proof.txt,APP-0390_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0390,loan_amount,requested loan amount for applicant APP-0390,APP-0390_loan_application.txt,APP-0390_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0390,credit_score,credit score for applicant APP-0390,APP-0390_credit_report.txt,APP-0390_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0391,income,verified annual income for applicant APP-0391,APP-0391_income_proof.txt,APP-0391_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0391,loan_amount,requested loan amount for applicant APP-0391,APP-0391_loan_application.txt,APP-0391_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0391,credit_score,credit score for applicant APP-0391,APP-0391_credit_report.txt,APP-0391_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0392,income,verified annual income for applicant APP-0392,APP-0392_income_proof.txt,APP-0392_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0392,loan_amount,requested loan amount for applicant APP-0392,APP-0392_loan_application.txt,APP-0392_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0392,credit_score,credit score for applicant APP-0392,APP-0392_credit_report.txt,APP-0392_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0393,income,verified annual income for applicant APP-0393,APP-0393_income_proof.txt,APP-0393_income_proof.txt,0.032266,1,3.0,1,True,True,True
+APP-0393,loan_amount,requested loan amount for applicant APP-0393,APP-0393_loan_application.txt,APP-0393_loan_application.txt,0.032266,1,3.0,1,True,True,True
+APP-0393,credit_score,credit score for applicant APP-0393,APP-0393_credit_report.txt,APP-0393_credit_report.txt,0.031778,1,5.0,1,True,True,True
+APP-0394,income,verified annual income for applicant APP-0394,APP-0394_income_proof.txt,APP-0394_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0394,loan_amount,requested loan amount for applicant APP-0394,APP-0394_loan_application.txt,APP-0394_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0394,credit_score,credit score for applicant APP-0394,APP-0394_credit_report.txt,APP-0394_credit_report.txt,0.016393,1,,1,True,True,True
+APP-0395,income,verified annual income for applicant APP-0395,APP-0395_income_proof.txt,APP-0395_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0395,loan_amount,requested loan amount for applicant APP-0395,APP-0395_loan_application.txt,APP-0395_loan_application.txt,0.032018,1,4.0,1,True,True,True
+APP-0395,credit_score,credit score for applicant APP-0395,APP-0395_credit_report.txt,APP-0395_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0396,income,verified annual income for applicant APP-0396,APP-0396_income_proof.txt,APP-0396_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0396,loan_amount,requested loan amount for applicant APP-0396,APP-0396_loan_application.txt,APP-0396_loan_application.txt,0.030886,1,9.0,1,True,True,True
+APP-0396,credit_score,credit score for applicant APP-0396,APP-0396_credit_report.txt,APP-0396_credit_report.txt,0.032787,1,1.0,1,True,True,True
+APP-0397,income,verified annual income for applicant APP-0397,APP-0397_income_proof.txt,APP-0397_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0397,loan_amount,requested loan amount for applicant APP-0397,APP-0397_loan_application.txt,APP-0397_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0397,credit_score,credit score for applicant APP-0397,APP-0397_credit_report.txt,APP-0397_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0398,income,verified annual income for applicant APP-0398,APP-0398_income_proof.txt,APP-0398_income_proof.txt,0.031099,1,8.0,1,True,True,True
+APP-0398,loan_amount,requested loan amount for applicant APP-0398,APP-0398_loan_application.txt,APP-0398_loan_application.txt,0.032522,1,2.0,1,True,True,True
+APP-0398,credit_score,credit score for applicant APP-0398,APP-0398_credit_report.txt,APP-0398_credit_report.txt,0.032522,1,2.0,1,True,True,True
+APP-0399,income,verified annual income for applicant APP-0399,APP-0399_income_proof.txt,APP-0399_income_proof.txt,0.032522,1,2.0,1,True,True,True
+APP-0399,loan_amount,requested loan amount for applicant APP-0399,APP-0399_loan_application.txt,APP-0399_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0399,credit_score,credit score for applicant APP-0399,APP-0399_credit_report.txt,APP-0399_credit_report.txt,0.030679,1,10.0,1,True,True,True
+APP-0400,income,verified annual income for applicant APP-0400,APP-0400_income_proof.txt,APP-0400_income_proof.txt,0.032787,1,1.0,1,True,True,True
+APP-0400,loan_amount,requested loan amount for applicant APP-0400,APP-0400_loan_application.txt,APP-0400_loan_application.txt,0.032787,1,1.0,1,True,True,True
+APP-0400,credit_score,credit score for applicant APP-0400,APP-0400_credit_report.txt,APP-0400_credit_report.txt,0.032787,1,1.0,1,True,True,True
