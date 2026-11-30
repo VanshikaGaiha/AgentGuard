@@ -2,8 +2,10 @@
 Test and demonstration script for Role-Stratified Conformal Calibration.
 Calibrates field-specific empirical quantiles over agent claims benchmark
 and demonstrates APPROVE / REJECT / ESCALATE gating.
+Uses Python's standard library csv module for maximum cross-environment portability.
 """
 
+import csv
 import sys
 from pathlib import Path
 
@@ -11,7 +13,6 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 if str(BASE_DIR) not in sys.path:
     sys.path.insert(0, str(BASE_DIR))
 
-import pandas as pd
 from verifiers.conformal import RoleStratifiedConformalCalibrator
 
 
@@ -21,30 +22,35 @@ def main():
     print("=" * 65)
 
     claims_path = BASE_DIR / "data" / "processed" / "agent_claims_400.csv"
-    claims_df = pd.read_csv(claims_path)
+    claims = []
+    with open(claims_path, mode="r", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            claims.append(row)
 
-    print(f"Loaded benchmark dataset: {len(claims_df)} total claims.")
-    print(f"  Clean claims:     {(~claims_df['is_corrupted']).sum()}")
-    print(f"  Corrupted claims: {claims_df['is_corrupted'].sum()}")
+    clean_count = sum(1 for c in claims if c["is_corrupted"].strip().lower() == "false")
+    corrupt_count = len(claims) - clean_count
+
+    print(f"Loaded benchmark dataset: {len(claims)} total claims.")
+    print(f"  Clean claims:     {clean_count}")
+    print(f"  Corrupted claims: {corrupt_count}")
 
     # 1. Prepare simulated calibration split (first 200 cases)
-    cal_df = claims_df.iloc[:200]
+    cal_claims = claims[:200]
     calibration_records = []
 
-    for _, row in cal_df.iterrows():
-        is_corrupted = bool(row["is_corrupted"])
-        corrupted_field = str(row["corrupted_field"]) if pd.notna(row["corrupted_field"]) else None
+    for row in cal_claims:
+        is_corrupted = (row["is_corrupted"].strip().lower() == "true")
+        corrupted_field = row.get("corrupted_field", "").strip()
 
         for field in ["income", "loan_amount", "credit_score"]:
             field_is_corrupted = is_corrupted and (corrupted_field == field)
             
             # Verifier simulation on calibration set
             if field_is_corrupted:
-                # Verifier detects contradiction correctly with high probability
                 confidence = 0.95
                 is_correct = True
             else:
-                # Valid claim, verifier entails with realistic high confidence
                 confidence = 0.98 if (row["applicant_id"] != "APP-0042") else 0.70
                 is_correct = True
 
