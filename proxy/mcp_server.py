@@ -11,7 +11,7 @@ import json
 import sys
 from typing import Any, Callable, Dict, Optional, TextIO
 
-from proxy.gateway import AgentGuardGateway
+from proxy.gateway import AgentGuardGateway, get_default_gateway
 from tools.banking import approve_loan, reject_loan
 
 
@@ -33,7 +33,7 @@ class AgentGuardMCPServer:
         gateway: Optional[AgentGuardGateway] = None,
         tool_handlers: Optional[Dict[str, Callable[..., Dict[str, Any]]]] = None,
     ):
-        self.gateway = gateway or AgentGuardGateway()
+        self.gateway = gateway or get_default_gateway()
         self.tool_handlers = tool_handlers or {
             "APPROVE_LOAN": self._handle_approve_loan,
             "REJECT_LOAN": self._handle_reject_loan,
@@ -151,10 +151,17 @@ class AgentGuardMCPServer:
 
             tool_name = params["name"]
             arguments = params.get("arguments") or {}
-            gate_result = self.gateway.evaluate_tool_call(
-                tool_name=tool_name,
-                arguments=arguments,
-            )
+            try:
+                gate_result = self.gateway.evaluate_tool_call(
+                    tool_name=tool_name,
+                    arguments=arguments,
+                )
+            except Exception as exc:  # fail closed, including audit-log failures
+                gate_result = {
+                    "success": False,
+                    "agentguard_decision": "BLOCK",
+                    "reason": f"Gateway error: {exc}",
+                }
 
             if gate_result["agentguard_decision"] == "ALLOW":
                 handler = self.tool_handlers.get(tool_name)

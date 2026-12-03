@@ -41,7 +41,7 @@ class TestReceiptsAndEnforcement(unittest.TestCase):
         set_receipt_enforcement(True)
 
     def tearDown(self):
-        set_receipt_enforcement(False)
+        set_receipt_enforcement(True)
 
     def test_direct_call_without_receipt_rejected_when_enforced(self):
         with self.assertRaises(ReceiptError):

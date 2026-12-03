@@ -46,3 +46,4 @@ data/processed/dense_evaluation_results.csv
 data/processed/hybrid_evaluation_results.csv
 data/processed/suite_evaluation_results.csv
 data/processed/audit_ledger.json
+data/processed/agentguard_audit.db*

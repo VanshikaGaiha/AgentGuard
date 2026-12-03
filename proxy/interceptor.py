@@ -1,9 +1,8 @@
 import math
 import re
 
-from proxy.receipts import DEFAULT_RECEIPT_AUTHORITY
+from proxy.gateway import get_default_gateway
 from tools.banking import approve_loan, reject_loan
-from verifiers.claim_verifier import verify_claims
 
 
 ALLOWED_ACTIONS = frozenset({"APPROVE_LOAN", "REJECT_LOAN"})
@@ -120,16 +119,13 @@ def intercept_tool_call(
         )
 
     # --------------------------------------------------------
-    # 2. VERIFY CLAIMS AGAINST EVIDENCE (FAIL-CLOSED)
+    # 2. EVALUATE THROUGH THE SINGLE GATEWAY (FAIL-CLOSED)
     # --------------------------------------------------------
 
+    claims = {k: v for k, v in tool_call.items() if k != "action"}
     try:
-        verification = verify_claims(
-            applicant_id=tool_call["applicant_id"],
-            income=tool_call["income"],
-            loan_amount=tool_call["loan_amount"],
-            credit_score=tool_call["credit_score"],
-        )
+        gateway = get_default_gateway()
+        result = gateway.evaluate_tool_call(tool_call["action"], claims)
     except Exception as exc:
         if verbose:
             print(f"\n[AgentGuard] Verification error; failing closed (BLOCK): {exc}")
@@ -139,101 +135,53 @@ def intercept_tool_call(
             error=str(exc),
         )
 
+    decision = result["agentguard_decision"]
+    fields = result["fields"]
+    verification = {
+        "applicant_id": tool_call["applicant_id"],
+        "all_verified": bool(fields) and all(f["verified"] for f in fields.values()),
+        "fields": fields,
+    }
+
     if verbose:
         print("\n[AgentGuard] Verification results:")
-
-        for field, result in verification["fields"].items():
-
-            if result["verified"]:
-                status = "VERIFIED"
-            else:
-                status = "CONTRADICTION"
-
+        for name, f in fields.items():
             print(
-                f"[AgentGuard] {field}: "
-                f"{status} "
-                f"(claimed={result['claimed_value']}, "
-                f"evidence={result['evidence_value']})"
+                f"[AgentGuard] {name}: {f['status']} "
+                f"(claimed={f['claimed_value']}, evidence={f['evidence_value']})"
             )
+        print(f"\n[AgentGuard] Decision: {decision} - {result['reason']}")
 
     # --------------------------------------------------------
     # 3. DECISION GATE
     # --------------------------------------------------------
 
-    if not verification.get("all_verified", False):
-
+    if decision != "ALLOW":
         if verbose:
-            print("\n[AgentGuard] Decision: BLOCK")
-            print(
-                "[AgentGuard] Banking action was NOT executed."
-            )
-
-        return _block_response(
-            message=(
-                "Tool call blocked because one or more "
-                "claims contradict the retrieved evidence."
-            ),
-            proposed_tool_call=tool_call,
-            verification=verification,
-        )
+            print("[AgentGuard] Banking action was NOT executed.")
+        return {
+            "success": False,
+            "agentguard_decision": decision,
+            "message": result["reason"],
+            "weak_fields": result["weak_fields"],
+            "escalation_id": result.get("escalation_id"),
+            "verification": verification,
+            "proposed_tool_call": tool_call,
+        }
 
     # --------------------------------------------------------
-    # 4. ALL CLAIMS VERIFIED
+    # 4. FORWARD VERIFIED CALL WITH ITS RECEIPT
     # --------------------------------------------------------
 
-    if verbose:
-        print("\n[AgentGuard] Decision: ALLOW")
-
-    # --------------------------------------------------------
-    # 5. MINT EXECUTION RECEIPT & FORWARD TO BANKING TOOL
-    # --------------------------------------------------------
-
-    receipt_args = {
-        "applicant_id": tool_call["applicant_id"],
-        "income": tool_call["income"],
-        "loan_amount": tool_call["loan_amount"],
-        "credit_score": tool_call["credit_score"],
-    }
-    receipt = DEFAULT_RECEIPT_AUTHORITY.issue_receipt(
-        tool_name=tool_call["action"],
-        args=receipt_args,
-    )
-
-    if tool_call["action"] == "APPROVE_LOAN":
-
-        banking_result = approve_loan(
-            applicant_id=tool_call["applicant_id"],
-            income=tool_call["income"],
-            loan_amount=tool_call["loan_amount"],
-            credit_score=tool_call["credit_score"],
-            receipt=receipt,
-        )
-
-    elif tool_call["action"] == "REJECT_LOAN":
-
-        if reason is None:
-            reason = "Rejected by underwriting agent"
-
-        banking_result = reject_loan(
-            applicant_id=tool_call["applicant_id"],
-            income=tool_call["income"],
-            loan_amount=tool_call["loan_amount"],
-            credit_score=tool_call["credit_score"],
-            reason=reason,
-            receipt=receipt,
-        )
-
+    args = dict(claims, receipt=result["receipt"], receipt_authority=gateway.receipt_authority)
+    if action == "APPROVE_LOAN":
+        banking_result = approve_loan(**args)
     else:
-        return _block_response(
-            message=f"Unknown banking action blocked: {tool_call['action']}",
-            proposed_tool_call=tool_call,
-            verification=verification,
-        )
+        banking_result = reject_loan(reason=reason or "Rejected by underwriting agent", **args)
 
     return {
         "success": True,
         "agentguard_decision": "ALLOW",
         "verification": verification,
-        "receipt": receipt,
         "banking_result": banking_result,
     }
