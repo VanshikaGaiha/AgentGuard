@@ -10,7 +10,7 @@ from proxy.receipts import DEFAULT_RECEIPT_AUTHORITY, ReceiptAuthority
 # ============================================================
 
 loan_decisions = []
-_enforce_receipts = os.environ.get("AGENTGUARD_ENFORCE_RECEIPTS", "0") == "1"
+_enforce_receipts = os.environ.get("AGENTGUARD_ENFORCE_RECEIPTS", "1") != "0"
 
 
 def set_receipt_enforcement(enabled: bool) -> None:

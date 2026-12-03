@@ -208,3 +208,14 @@ STARTED components.
 
 Update this document whenever architecture, schemas, metrics, or
 implementation status materially changes.
+
+## Review fixes (4 December 2026)
+
+- Extraction reads only line-start labels. Unreadable or differing values go to human review.
+- Lakh and crore units are applied, including on monthly income. Credit scores must be 300-900.
+- Calibration can no longer turn a mismatch into ALLOW.
+- Banking tools require a receipt by default.
+- The interceptor and MCP server use one gateway with the SQLite audit log and review queue.
+- Unknown applicants with no evidence are blocked.
+- Open: prompt-injection hits only raise an alert; used receipts are tracked in memory only;
+  the 180-case benchmark is templated and has no LLM judge or NLI baseline.

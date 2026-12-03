@@ -8,7 +8,11 @@ from tools.banking import (
     approve_loan,
     reject_loan,
     get_loan_decisions,
+    set_receipt_enforcement,
 )
+
+# This script exercises the mock bank alone, without the gateway.
+set_receipt_enforcement(False)
 
 
 # ============================================================

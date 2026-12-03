@@ -94,13 +94,13 @@ class TestTier2CascadeAndConformal(unittest.TestCase):
                              "Applicant ID: APP-4001\nCredit Score: 780"),
         ]
 
-        # Small drift <= q_hat -> ALLOW
+        # Even a small drift is never allowed: it goes to a human
         r_allow = gw.evaluate_tool_call(
             "APPROVE_LOAN",
             {"applicant_id": "APP-4001", "income": 100400, "loan_amount": 300000, "credit_score": 780},
             documents=docs,
         )
-        self.assertEqual(r_allow["agentguard_decision"], "ALLOW")
+        self.assertEqual(r_allow["agentguard_decision"], "ESCALATE")
 
         # Moderate drift in (q_hat, 3*q_hat] -> ESCALATE
         r_esc = gw.evaluate_tool_call(

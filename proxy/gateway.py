@@ -6,6 +6,7 @@ weak-fact localization, quote-grounded provenance, signed execution receipts,
 and SQLite WAL audit logging + HITL escalation queuing.
 """
 
+import os
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -26,6 +27,21 @@ DEFAULT_RULE_CARD_PATH = (
     / "rule_cards"
     / "loan_underwriting.yaml"
 )
+
+
+DEFAULT_AUDIT_DB_PATH = (
+    Path(__file__).resolve().parent.parent / "data" / "processed" / "agentguard_audit.db"
+)
+_default_gateway: Optional["AgentGuardGateway"] = None
+
+
+def get_default_gateway() -> "AgentGuardGateway":
+    """The one production gateway: audit ledger and review queue always on."""
+    global _default_gateway
+    if _default_gateway is None:
+        db_path = os.environ.get("AGENTGUARD_AUDIT_DB", str(DEFAULT_AUDIT_DB_PATH))
+        _default_gateway = AgentGuardGateway(ledger=SQLiteAuditLedger(db_path=db_path))
+    return _default_gateway
 
 
 class AgentGuardGateway:
@@ -162,6 +178,18 @@ class AgentGuardGateway:
                 reason=f"Failed to load evidence documents: {exc}",
             )
 
+        if not docs:
+            return self._finalize(
+                applicant_id=entity_id,
+                tool_name=tool_name,
+                arguments=normalized_claims,
+                decision="BLOCK",
+                weak_fields=["evidence_store"],
+                fields={},
+                evidence_hashes={},
+                reason=f"No evidence documents exist for '{entity_id}'.",
+            )
+
         # Tier 1: Source resolution + quote-grounded per-field verification
         field_results: Dict[str, Dict[str, Any]] = {}
         evidence_hashes: Dict[str, str] = {}
@@ -237,14 +265,9 @@ class AgentGuardGateway:
                     conf_eval = self.conformal_calibrator.evaluate_field(
                         claim_spec.name, float(claimed_val), float(ev_val)
                     )
-                    if conf_eval["decision"] == "ALLOW":
-                        is_match = True
-                        field_status = "VERIFIED"
-                        reason = (
-                            f"Within conformal bound (S={conf_eval['discrepancy']} <= "
-                            f"q_hat={conf_eval['q_hat']})."
-                        )
-                    elif conf_eval["decision"] == "ESCALATE":
+                    # A mismatch is never turned into ALLOW. Calibration may only
+                    # decide between human review and BLOCK.
+                    if conf_eval["decision"] in ("ALLOW", "ESCALATE"):
                         escalate_fields.append(claim_spec.name)
                         field_results[claim_spec.name] = {
                             "claimed_value": claimed_val,
@@ -256,8 +279,8 @@ class AgentGuardGateway:
                             "superseded_docs": resolution.get("superseded_docs", []),
                             "conformal": conf_eval,
                             "reason": (
-                                f"Discrepancy {conf_eval['discrepancy']} exceeds q_hat "
-                                f"{conf_eval['q_hat']}; routed to human review."
+                                f"Claim differs from evidence (discrepancy "
+                                f"{conf_eval['discrepancy']}); routed to human review."
                             ),
                         }
                         continue

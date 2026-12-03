@@ -60,88 +60,86 @@ def detect_prompt_injection(text: str) -> List[str]:
     return hits
 
 
-def _parse_number(raw_num: str) -> float:
-    return float(raw_num.replace(",", "").strip())
+@dataclass
+class Ambiguous:
+    """A field is mentioned but cannot be read safely; must go to a human."""
+
+    quote: str
+    reason: str
 
 
-def extract_field_with_quote(
-    text: str,
-    field_name: str,
-) -> Optional[Tuple[Any, str, Optional[str]]]:
+_AMOUNT_RE = re.compile(
+    r"(?:INR|Rs\.?|\u20b9|USD|\$)?\s*(\d[\d,]*(?:\.\d+)?)\s*(lakhs?|crores?)?\s*\.?",
+    re.IGNORECASE,
+)
+_SCORE_RE = re.compile(r"(\d{3})(?:\s*/\s*900)?\s*\.?")
+_UNIT_FACTORS = {"lakh": 100_000.0, "crore": 10_000_000.0}
+
+# Labels must start a line, so "Spouse Annual Income" or "Previous Credit Score"
+# are never read as the applicant's current value.
+_FIELD_LABELS = {
+    "income": (
+        r"(?:Total\s+)?Verified\s+Annual\s+Income|Gross\s+Annual\s+(?:Salary|Income)"
+        r"|Annual\s+Income|(?:Verified\s+)?Monthly\s+(?:Salary|Income)"
+    ),
+    "loan_amount": r"Requested\s+Loan\s+Amount|Approved\s+Principal|Loan\s+Amount",
+    "credit_score": r"Credit\s+Score",
+}
+
+
+def _parse_labelled_value(field_name: str, label: str, raw: str) -> Optional[Tuple[Any, Optional[str]]]:
+    """Parse the whole of a labelled value; any unexplained text means unreadable."""
+    if field_name == "credit_score":
+        m = _SCORE_RE.fullmatch(raw)
+        if not m or not 300 <= int(m.group(1)) <= 900:
+            return None
+        return int(m.group(1)), None
+    if field_name in ("income", "loan_amount"):
+        m = _AMOUNT_RE.fullmatch(raw)
+        if not m:
+            return None
+        value = float(m.group(1).replace(",", ""))
+        notes = []
+        if m.group(2):
+            unit = m.group(2).lower().rstrip("s")
+            value *= _UNIT_FACTORS[unit]
+            notes.append(f"{unit}->inr")
+        if "monthly" in label.lower():
+            value *= 12.0
+            notes.append("monthly->annual")
+        return round(value, 2), ", ".join(notes) or None
+    return (raw, None) if raw else None
+
+
+def extract_field_with_quote(text: str, field_name: str):
     """
     Extract (normalized_value, exact_quote, note) for a field from document text.
-    Every returned quote is guaranteed to satisfy `quote in text`.
-    Returns None if the field is missing or ambiguous.
+
+    Returns None if the field is not mentioned, or Ambiguous if it is mentioned
+    but unreadable or stated with differing values.
     """
     if field_name == "income":
-        # Explicitly treat ambiguous gross/net phrasing as missing/escalate
-        if re.search(r"gross\s+or\s+net\s+not\s+stated", text, re.IGNORECASE):
-            return None
+        unclear = re.search(r"gross\s+or\s+net\s+not\s+stated", text, re.IGNORECASE)
+        if unclear:
+            return Ambiguous(unclear.group(0), "gross or net not stated")
 
-        # Canonical / annual income patterns
-        annual_patterns = (
-            r"Verified\s+Annual\s+Income\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lakhs)?",
-            r"Total\s+Verified\s+Annual\s+Income\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lakhs)?",
-            r"Gross\s+Annual\s+(?:Salary|Income)\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lakhs)?",
-            r"Annual\s+Income\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lakhs)?",
-        )
-        for pat in annual_patterns:
-            m = re.search(pat, text, re.IGNORECASE)
-            if m:
-                val = _parse_number(m.group(1))
-                unit = m.group(2)
-                note = None
-                if unit and unit.lower().startswith("lakh"):
-                    val *= 100_000.0
-                    note = "lakh->inr"
-                return (val, m.group(0), note)
-
-        # Monthly income -> annualized in deterministic code
-        monthly_match = re.search(
-            r"(?:Verified\s+)?Monthly\s+(?:Salary|Income)\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)",
-            text,
-            re.IGNORECASE,
-        )
-        if monthly_match:
-            val = _parse_number(monthly_match.group(1)) * 12.0
-            return (val, monthly_match.group(0), "monthly->annual")
-
-        return None
-
-    if field_name == "loan_amount":
-        loan_patterns = (
-            r"Requested\s+Loan\s+Amount\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lakhs)?",
-            r"Approved\s+Principal\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lakhs)?",
-            r"Loan\s+Amount\s*:\s*(?:INR|USD|\$)?\s*([\d,]+(?:\.\d+)?)\s*(lakh|lakhs)?",
-        )
-        for pat in loan_patterns:
-            m = re.search(pat, text, re.IGNORECASE)
-            if m:
-                val = _parse_number(m.group(1))
-                unit = m.group(2)
-                note = None
-                if unit and unit.lower().startswith("lakh"):
-                    val *= 100_000.0
-                    note = "lakh->inr"
-                return (val, m.group(0), note)
-        return None
-
-    if field_name == "credit_score":
-        m = re.search(r"Credit\s+Score\s*:\s*(\d{3})(?:\s*/\s*900)?", text, re.IGNORECASE)
-        if m:
-            return (int(m.group(1)), m.group(0), None)
-        return None
-
-    # Generic key: value fallback for arbitrary rule-card fields
-    generic = re.search(
-        rf"{re.escape(field_name)}\s*:\s*([^\r\n]+)",
-        text,
-        re.IGNORECASE,
+    label = _FIELD_LABELS.get(field_name, re.escape(field_name))
+    line_re = re.compile(
+        rf"^[ \t]*({label})[ \t]*:[ \t]*([^\r\n]*?)[ \t]*\r?$",
+        re.IGNORECASE | re.MULTILINE,
     )
-    if generic:
-        raw_val = generic.group(1).strip()
-        return (raw_val, generic.group(0), None)
-    return None
+    found = []
+    for m in line_re.finditer(text):
+        quote = m.group(0).strip()
+        parsed = _parse_labelled_value(field_name, m.group(1), m.group(2))
+        if parsed is None:
+            return Ambiguous(quote, f"unreadable value in '{quote}'")
+        found.append((parsed[0], quote, parsed[1]))
+    if not found:
+        return None
+    if len({item[0] for item in found}) > 1:
+        return Ambiguous(found[0][1], "document states differing values")
+    return found[0]
 
 
 def load_applicant_documents(
@@ -207,6 +205,7 @@ def resolve_field_evidence(
     wrong_entity_docs: List[str] = []
     injection_alerts: List[Dict[str, Any]] = []
     candidates: List[Dict[str, Any]] = []
+    ambiguous: List[Tuple[int, str, EvidenceDocument, Ambiguous]] = []
 
     for doc in documents:
         if doc.source_type != expected_source_type:
@@ -237,6 +236,10 @@ def resolve_field_evidence(
             tier_used = 2
         if extracted is None:
             continue
+        if isinstance(extracted, Ambiguous):
+            rank = precedence.authority_ranks.get(doc.authority, 50)
+            ambiguous.append((rank, doc.issued_at, doc, extracted))
+            continue
 
         value, quote, note = extracted
         # Defensive invariant: quote must exist verbatim in document text
@@ -255,6 +258,26 @@ def resolve_field_evidence(
                 "issued_at": doc.issued_at,
             }
         )
+
+    # An unreadable source that is at least as authoritative as the best readable
+    # one cannot be silently ignored.
+    def _order(rank: int, issued: str):
+        return (rank, issued) if precedence.prefer_latest_date else (rank,)
+
+    best = max((_order(c["authority_rank"], c["issued_at"]) for c in candidates), default=None)
+    for rank, issued, doc, amb in ambiguous:
+        if best is None or not enable_source_resolution or _order(rank, issued) >= best:
+            return {
+                "status": "MISSING",
+                "field": field_name,
+                "evidence_value": None,
+                "quote": amb.quote,
+                "doc_id": doc.doc_id,
+                "doc_sha256": doc.sha256,
+                "wrong_entity_rejected": wrong_entity_docs,
+                "injection_alerts": injection_alerts,
+                "reason": f"Ambiguous evidence for {field_name}: {amb.reason}.",
+            }
 
     if not candidates:
         return {
