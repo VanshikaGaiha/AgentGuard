@@ -16,6 +16,8 @@ Keep this file at the repository root beside `PROJECT_DOCUMENTATION.md`,
 
 ## Validated runtime
 
+V1 baseline runtime (preserved):
+
 ``` text
 agent/underwriting.py
 → proxy/interceptor.py
@@ -25,27 +27,49 @@ agent/underwriting.py
 → tools/banking.py
 ```
 
-BM25 is a separately validated retrieval baseline. Dense retrieval is in
-progress.
+V2 Gateway & MCP runtime (implemented & tested):
+
+``` text
+MCP JSON-RPC 2.0 client
+→ proxy/mcp_server.py
+→ proxy/gateway.py (config/rule_cards/loan_underwriting.yaml)
+→ verifiers/source_resolver.py (+ optional verifiers/cascade.py & DiscrepancyConformalCalibrator)
+→ ALLOW (signed receipt) / BLOCK / ESCALATE (HITL queue)
+→ audit/sqlite_ledger.py (SQLite WAL hash-chained ledger)
+→ tools/banking.py (receipt-enforced when enabled)
+```
+
+BM25, Dense, and Hybrid RRF retrieval are implemented in
+`verifiers/retrieval/`.
 
 ## Repository rules
 
 -   `agent/`: never call banking directly; route through the
-    interceptor.
--   `proxy/`: pre-execution trust boundary.
+    interceptor or MCP gateway.
+-   `proxy/`: pre-execution trust boundary (`interceptor.py` V1,
+    `gateway.py`, `rule_cards.py`, `receipts.py`, `mcp_server.py`).
 -   `verifiers/evidence.py`: exact lookup baseline.
 -   `verifiers/claim_verifier.py`: deterministic per-field comparison.
--   `verifiers/retrieval/bm25.py`: validated lexical retrieval.
--   `verifiers/retrieval/dense.py`: in progress until independently
-    evaluated.
--   `tools/`: mocked downstream actions only.
+-   `verifiers/source_resolver.py`: metadata precedence, wrong-entity
+    guard, quote grounding, and indirect injection detection.
+-   `verifiers/cascade.py`: Tier-2 quote-verified semantic fallback.
+-   `verifiers/conformal.py`: `RoleStratifiedConformalCalibrator` and
+    `DiscrepancyConformalCalibrator`.
+-   `verifiers/retrieval/`: `bm25.py`, `dense.py`, and `hybrid.py`.
+-   `audit/`: `ledger.py` (JSON) and `sqlite_ledger.py` (SQLite WAL +
+    HITL escalation queue).
+-   `config/rule_cards/`: declarative YAML tool verification contracts.
+-   `tools/`: mocked downstream actions only (supports HMAC receipt
+    enforcement).
 -   `data/raw/`: source data; keep out of Git.
 -   `data/evidence/`: clean generated evidence; never inject
     experimental errors here.
--   `eval/`: reproducible benchmarks.
+-   `eval/`: reproducible benchmarks (`evaluate_baseline.py`,
+    `evaluate_bm25.py`, `evaluate_dense.py`, `evaluate_hybrid.py`,
+    `evaluate_suite.py`).
 -   `scripts/`: generation and regression/component tests.
--   `audit/`, `api/`, `config/`, `ui/`: future phases; folder existence
-    does not imply implementation.
+-   `api/`, `ui/`: future phases; folder existence does not imply
+    implementation.
 
 ## Contracts
 
@@ -69,14 +93,10 @@ credit_score  → credit report
 Preserve per-field verification output containing claimed value,
 evidence value, and verified status.
 
-Current gate:
+Current gates:
 
-``` text
-all_verified True  → ALLOW
-all_verified False → BLOCK
-```
-
-ESCALATE is not implemented.
+- V1 (`proxy/interceptor.py`): `all_verified True → ALLOW`, `False → BLOCK` (fail-closed on errors/invalid inputs).
+- V2 (`proxy/gateway.py` & `proxy/mcp_server.py`): `ALLOW` (with single-use HMAC receipt), `BLOCK` (contradiction / schema / derived-check failure), or `ESCALATE` (missing, ambiguous, or conflicting authoritative evidence → SQLite HITL queue).
 
 ## Regression cases
 
@@ -127,7 +147,7 @@ Never present either 100% result as general real-world performance.
 Exact lookup COMPLETE
 BM25         COMPLETE
 Dense        COMPLETE
-Hybrid       IN PROGRESS
+Hybrid RRF   COMPLETE (verifiers/retrieval/hybrid.py)
 ```
 
 Preserve each baseline and evaluate retrieval separately from
@@ -135,9 +155,9 @@ verification.
 
 ## Immediate task
 
-Implement BM25 + Dense Hybrid Fusion (Reciprocal Rank Fusion / RRF)
-and benchmark it on the same 1,200 queries to demonstrate combined
-lexical-semantic superiority.
+Run live GPU/API baselines (`B1` DeBERTa-v3 NLI, `B2` LLM Judge, `B3`
+LLM Judge + Calculator) against `AgentGuardGateway` on a human-authored
+held-out multi-document test set with inter-annotator agreement.
 
 ## Non-negotiable rules
 

@@ -13,9 +13,9 @@ checked against evidence before downstream execution.
 Data preparation                    COMPLETE
 Evidence corpus (1,200 docs)        COMPLETE
 Injected-error benchmark            COMPLETE
-Mock banking                        COMPLETE
+Mock banking (+ receipt enforcement) COMPLETE
 Baseline underwriting               COMPLETE
-Interceptor V1                      COMPLETE
+Interceptor V1 (hardened)           COMPLETE
 Exact lookup V1                     COMPLETE
 Claim verifier V1                   COMPLETE
 ALLOW/BLOCK V1                      COMPLETE
@@ -28,12 +28,18 @@ BM25 Top-1/Top-3/Top-5              1.0000 / 1.0000 / 1.0000
 Dense retrieval                     COMPLETE
 Dense 1,200-query evaluation        COMPLETE
 Dense Top-1/Top-3/Top-5             0.6417 / 0.8225 / 0.8725
-Hybrid retrieval                    IN PROGRESS
-Actual MCP integration              NOT STARTED
-Semantic/NLI/LLM verification       NOT STARTED
-Conformal calibration               NOT STARTED
-Human review                        NOT STARTED
-Hash-chained audit                  NOT STARTED
+Hybrid RRF retrieval                COMPLETE (verifiers/retrieval/hybrid.py)
+Declarative Rule Cards (YAML)       COMPLETE (proxy/rule_cards.py)
+HMAC Execution Receipts             COMPLETE (proxy/receipts.py)
+Source Resolver + 3-Way Gateway     COMPLETE (verifiers/source_resolver.py, proxy/gateway.py)
+MCP JSON-RPC 2.0 Server (stdio)     COMPLETE (proxy/mcp_server.py)
+Tier-2 Quote-Verified Fallback      COMPLETE (verifiers/cascade.py)
+Discrepancy Conformal Calibrator    COMPLETE (verifiers/conformal.py)
+Hash-Chained Audit + HITL Queue     COMPLETE (audit/ledger.py, audit/sqlite_ledger.py)
+Multi-Document Suite (180 cases)    COMPLETE (eval/evaluate_suite.py)
+DeBERTa-v3 NLI & LLM Judge Runs     NOT RUN (requires GPU/API weights)
+Human-Authored Held-Out Test Set    IN PROGRESS
+Web HITL Review UI                  NOT STARTED
 ```
 
 ## Repository placement
@@ -171,18 +177,23 @@ Ignore `.venv/`, `.env`, caches, `data/raw/`, `data/evidence/`, and
 generated evaluation outputs. The small canonical
 `applicant_sample_400.csv` and `agent_claims_400.csv` may be committed.
 
+## Multi-Document Gateway & MCP Benchmark (`eval/evaluate_suite.py`)
+
+Evaluated across 180 seeded synthetic cases (seed=42, 20 per category across 9 failure types: canonical clean, paraphrased/unit-shifted, outdated evidence, wrong value, derived rule error, indirect prompt injection, conflicting sources, missing/ambiguous evidence, and wrong-entity collision):
+
+- `B0_Exact_Regex`: FAR `0.333` (`[0.255, 0.422]`), FBR `0.667` (`[0.541, 0.773]`), GateAcc `0.3333`, p50 `0.004 ms`
+- `Ablation_No_Source_Res`: FAR `0.000` (`[0.000, 0.031]`), FBR `0.333` (`[0.227, 0.459]`), GateAcc `0.7778`, p50 `0.037 ms`
+- `Ablation_No_Entity_Guard`: FAR `0.167` (`[0.111, 0.243]`), FBR `0.000` (`[0.000, 0.060]`), GateAcc `0.8889`, p50 `0.049 ms`
+- `Ablation_No_Derived_Check`: FAR `0.167` (`[0.111, 0.243]`), FBR `0.000` (`[0.000, 0.060]`), GateAcc `0.8889`, p50 `0.044 ms`
+- `AgentGuard_Full`: FAR `0.000` (`[0.000, 0.031]`), FBR `0.000` (`[0.000, 0.060]`), GateAcc `1.0000`, WeakLoc `1.0000`, p50 `0.043 ms`
+
+This is a controlled synthetic multi-document ablation benchmark, not general real-world performance against unseen human-authored prose.
+
 ## Immediate next milestone
 
-1.  Ensure `verifiers/retrieval/dense.py` exists and imports.
-2.  Confirm FastEmbed is installed.
-3.  Load `BAAI/bge-small-en-v1.5`.
-4.  Embed all 1,200 evidence documents.
-5.  Test representative queries.
-6.  Add `eval/evaluate_dense.py`.
-7.  Measure Top-1/Top-3/Top-5 on 1,200 queries.
-8.  Analyze failures.
-9.  Freeze the dense baseline.
-10. Only then implement BM25 + dense hybrid fusion.
+1. Author labelling guidelines and a human-written held-out multi-document test set with inter-annotator agreement (Cohen's kappa).
+2. Run live `B1` (DeBERTa-v3 NLI), `B2` (LLM Judge), and `B3` (LLM Judge + Calculator) baselines on GPU/API against `AgentGuardGateway`.
+3. Add a lightweight HITL review UI (`ui/` / `api/`) reading from `SQLiteAuditLedger.escalation_queue`.
 
 ## Engineering principles
 

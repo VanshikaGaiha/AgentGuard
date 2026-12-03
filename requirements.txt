@@ -1,7 +1,9 @@
-pandas
-numpy
-scipy
-rank-bm25
+pandas>=2.2
+numpy>=2.0
+scipy>=1.14
+pydantic>=2.10
+PyYAML>=6.0
+rank-bm25>=0.2.2
 fastembed
 torch
 transformers

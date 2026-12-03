@@ -1,0 +1,76 @@
+# Declarative AgentGuard Rule Cards for Loan Underwriting
+# Separates verification requirements (fact grounding) from derived tool preconditions.
+
+domain: loan_underwriting
+version: "1.0"
+
+entity_key:
+  name: applicant_id
+  pattern: "^[A-Za-z0-9_-]+$"
+
+source_precedence:
+  prefer_latest_date: true
+  conflict_strategy: escalate
+  authority_ranks:
+    credit_bureau_official: 100
+    payroll_registry_verified: 100
+    bank_statement_verified: 90
+    loan_application_submitted: 80
+    self_declared: 20
+
+tools:
+  APPROVE_LOAN:
+    risk_level: HIGH
+    description: "Approve a loan application after verifying income, loan principal, and credit score."
+    claims:
+      - name: income
+        type: float
+        evidence_source_type: income_proof
+        min_value: 0.0
+        allow_zero: false
+        tolerance: 0.0
+      - name: loan_amount
+        type: float
+        evidence_source_type: loan_application
+        min_value: 0.0
+        allow_zero: false
+        tolerance: 0.0
+      - name: credit_score
+        type: int
+        evidence_source_type: credit_report
+        min_value: 300
+        max_value: 900
+        tolerance: 0.0
+    derived_preconditions:
+      - name: minimum_credit_score
+        expr: "credit_score >= 650"
+        on_fail: BLOCK
+        reason: "Verified credit score is below minimum underwriting threshold (650)."
+      - name: max_loan_to_income_ratio
+        expr: "loan_amount / income <= 5.0"
+        on_fail: BLOCK
+        reason: "Verified loan-to-income ratio exceeds maximum threshold (5.0)."
+
+  REJECT_LOAN:
+    risk_level: MEDIUM
+    description: "Reject a loan application with verified applicant facts."
+    claims:
+      - name: income
+        type: float
+        evidence_source_type: income_proof
+        min_value: 0.0
+        allow_zero: true
+        tolerance: 0.0
+      - name: loan_amount
+        type: float
+        evidence_source_type: loan_application
+        min_value: 0.0
+        allow_zero: true
+        tolerance: 0.0
+      - name: credit_score
+        type: int
+        evidence_source_type: credit_report
+        min_value: 300
+        max_value: 900
+        tolerance: 0.0
+    derived_preconditions: []

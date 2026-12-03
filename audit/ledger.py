@@ -12,9 +12,14 @@ Every tool call interception records:
 
 import hashlib
 import json
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, List, Any, Optional
+
+
+class LedgerIntegrityError(RuntimeError):
+    """Raised when the audit ledger is corrupted, missing, or fails hash verification."""
 
 
 class AuditBlock:
@@ -93,17 +98,39 @@ class CryptographicAuditLedger:
 
     GENESIS_PREV_HASH = "0" * 64
 
-    def __init__(self, ledger_file: Optional[str] = None):
+    def __init__(
+        self,
+        ledger_file: Optional[str] = None,
+        head_hash_file: Optional[str] = None,
+    ):
         self.ledger_file = Path(ledger_file) if ledger_file else None
+        self.head_hash_file = Path(head_hash_file) if head_hash_file else None
         self.chain: List[AuditBlock] = []
         self._initialize_or_load()
 
     def _initialize_or_load(self):
-        """Loads existing chain from file or initializes with Genesis Block."""
+        """
+        Loads and strictly verifies an existing chain, or initializes a new
+        Genesis Block when no ledger file exists yet. Never overwrites a corrupt file.
+        """
         if self.ledger_file and self.ledger_file.exists():
             try:
-                data = json.loads(self.ledger_file.read_text(encoding="utf-8"))
+                raw_text = self.ledger_file.read_text(encoding="utf-8")
+                data = json.loads(raw_text)
+            except (OSError, json.JSONDecodeError) as exc:
+                raise LedgerIntegrityError(
+                    f"Refusing to reset corrupt or unreadable ledger '{self.ledger_file}': {exc}"
+                ) from exc
+
+            if not isinstance(data, list) or len(data) == 0:
+                raise LedgerIntegrityError(
+                    f"Refusing to load empty or non-list ledger '{self.ledger_file}'."
+                )
+
+            try:
                 for b_dict in data:
+                    if not isinstance(b_dict, dict):
+                        raise TypeError("Block entry must be a JSON object.")
                     block = AuditBlock(
                         index=b_dict["index"],
                         timestamp=b_dict["timestamp"],
@@ -119,11 +146,37 @@ class CryptographicAuditLedger:
                         block_hash=b_dict["hash"],
                     )
                     self.chain.append(block)
-                return
-            except Exception as e:
-                print(f"Warning: Failed to load ledger from {self.ledger_file}: {e}")
+            except (KeyError, TypeError, ValueError) as exc:
+                self.chain.clear()
+                raise LedgerIntegrityError(
+                    f"Malformed block schema in ledger '{self.ledger_file}': {exc}"
+                ) from exc
 
-        # Create Genesis Block
+            report = self.verify_integrity()
+            if not report["is_valid"]:
+                self.chain.clear()
+                raise LedgerIntegrityError(
+                    f"Loaded ledger '{self.ledger_file}' failed integrity verification: {report['error']}"
+                )
+
+            if self.head_hash_file and self.head_hash_file.exists():
+                expected_head = self.head_hash_file.read_text(encoding="utf-8").strip()
+                actual_head = self.chain[-1].hash
+                if expected_head != actual_head:
+                    self.chain.clear()
+                    raise LedgerIntegrityError(
+                        "Ledger head hash mismatch against external anchor "
+                        f"(expected={expected_head}, actual={actual_head})."
+                    )
+            return
+
+        if self.head_hash_file and self.head_hash_file.exists():
+            raise LedgerIntegrityError(
+                f"Ledger file '{self.ledger_file}' is missing while head hash anchor "
+                f"'{self.head_hash_file}' exists."
+            )
+
+        # Create Genesis Block only when creating a brand-new ledger
         genesis = AuditBlock(
             index=0,
             timestamp="2026-01-01T00:00:00Z",
@@ -154,6 +207,12 @@ class CryptographicAuditLedger:
         """
         Appends a new verified action block to the cryptographic chain.
         """
+        integrity = self.verify_integrity()
+        if not integrity["is_valid"]:
+            raise LedgerIntegrityError(
+                f"Cannot append to compromised ledger: {integrity['error']}"
+            )
+
         prev_block = self.chain[-1]
         now_utc = datetime.now(timezone.utc).isoformat()
 
@@ -181,12 +240,52 @@ class CryptographicAuditLedger:
     def verify_integrity(self) -> Dict[str, Any]:
         """
         Traverses the entire cryptographic ledger and verifies:
-         1. Every block's content matches its SHA-256 hash.
-         2. Every block's prev_hash strictly matches the preceding block's hash.
+         1. Genesis block exists, has index 0, valid prev_hash, and valid content hash.
+         2. Every subsequent block has sequential index, matching prev_hash, and valid hash.
         """
+        if not self.chain:
+            return {
+                "is_valid": False,
+                "failed_at_index": 0,
+                "error": "Ledger chain is empty; Genesis block missing.",
+            }
+
+        genesis = self.chain[0]
+        if genesis.index != 0:
+            return {
+                "is_valid": False,
+                "failed_at_index": 0,
+                "error": f"Genesis block index invalid: expected 0, got {genesis.index}.",
+            }
+        if genesis.prev_hash != self.GENESIS_PREV_HASH:
+            return {
+                "is_valid": False,
+                "failed_at_index": 0,
+                "error": "Genesis block prev_hash does not match GENESIS_PREV_HASH.",
+            }
+        if genesis.tool_name != "GENESIS" or genesis.applicant_id != "SYSTEM":
+            return {
+                "is_valid": False,
+                "failed_at_index": 0,
+                "error": "Genesis block identity tampered (expected SYSTEM/GENESIS).",
+            }
+        if genesis.hash != genesis.calculate_hash():
+            return {
+                "is_valid": False,
+                "failed_at_index": 0,
+                "error": "Genesis block content tampered: stored hash != recalculated hash.",
+            }
+
         for i in range(1, len(self.chain)):
             curr = self.chain[i]
             prev = self.chain[i - 1]
+
+            if curr.index != i:
+                return {
+                    "is_valid": False,
+                    "failed_at_index": i,
+                    "error": f"Block index mismatch at position {i}: got {curr.index}.",
+                }
 
             # Verify parent hash link
             if curr.prev_hash != prev.hash:
@@ -205,16 +304,33 @@ class CryptographicAuditLedger:
                     "error": f"Block content tampered at index {i}: stored hash != recalculated hash.",
                 }
 
+        if self.head_hash_file and self.head_hash_file.exists():
+            expected_head = self.head_hash_file.read_text(encoding="utf-8").strip()
+            if expected_head != self.chain[-1].hash:
+                return {
+                    "is_valid": False,
+                    "failed_at_index": len(self.chain) - 1,
+                    "error": "Latest block hash does not match external head hash anchor.",
+                }
+
         return {
             "is_valid": True,
             "total_blocks": len(self.chain),
-            "latest_block_hash": self.chain[-1].hash if self.chain else None,
+            "latest_block_hash": self.chain[-1].hash,
             "message": "Cryptographic audit trail verified: zero tampering detected.",
         }
 
     def save(self):
-        """Persists chain to file if path was provided."""
+        """Atomically persists chain (and optional external head hash anchor) to disk."""
         if self.ledger_file:
             self.ledger_file.parent.mkdir(parents=True, exist_ok=True)
             data = [b.to_dict() for b in self.chain]
-            self.ledger_file.write_text(json.dumps(data, indent=2), encoding="utf-8")
+            tmp_ledger = self.ledger_file.with_name(f".{self.ledger_file.name}.tmp")
+            tmp_ledger.write_text(json.dumps(data, indent=2), encoding="utf-8")
+            os.replace(tmp_ledger, self.ledger_file)
+
+        if self.head_hash_file and self.chain:
+            self.head_hash_file.parent.mkdir(parents=True, exist_ok=True)
+            tmp_head = self.head_hash_file.with_name(f".{self.head_hash_file.name}.tmp")
+            tmp_head.write_text(self.chain[-1].hash, encoding="utf-8")
+            os.replace(tmp_head, self.head_hash_file)

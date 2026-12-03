@@ -160,3 +160,98 @@ class RoleStratifiedConformalCalibrator:
             "alpha": alpha,
             "reason": reason,
         }
+
+
+class DiscrepancyConformalCalibrator:
+    """
+    Role-stratified split conformal calibrator operating on empirical normalized
+    claim-vs-evidence discrepancy:
+        S_j = |c_j - e_j| / max(|c_j|, |e_j|, eps)
+
+    Unlike raw LLM confidence calibration, this measures actual numerical drift
+    between agent claims and ground-truth evidence, gating the boundary between:
+      - ALLOW    (S_j <= q_hat_j)
+      - ESCALATE (q_hat_j < S_j <= escalate_upper_j)
+      - BLOCK    (S_j > escalate_upper_j)
+    """
+
+    DEFAULT_ALPHA = {
+        "income": 0.05,
+        "loan_amount": 0.05,
+        "credit_score": 0.05,
+    }
+
+    def __init__(
+        self,
+        alpha_dict: Optional[Dict[str, float]] = None,
+        escalate_multiplier: float = 2.0,
+        eps: float = 1.0,
+    ):
+        self.alpha_dict = alpha_dict.copy() if alpha_dict is not None else self.DEFAULT_ALPHA.copy()
+        self.escalate_multiplier = max(1.0, float(escalate_multiplier))
+        self.eps = max(1e-9, float(eps))
+        self.quantiles: Dict[str, float] = {}
+        self.calibration_sizes: Dict[str, int] = {}
+        self.is_calibrated = False
+
+    def compute_discrepancy(self, claimed_value: float, evidence_value: float) -> float:
+        c = float(claimed_value)
+        e = float(evidence_value)
+        denom = max(abs(c), abs(e), self.eps)
+        return abs(c - e) / denom
+
+    def calibrate(self, calibration_records: List[Dict[str, Any]]) -> Dict[str, float]:
+        """
+        Calibrate per-field quantiles from valid (acceptable) claim-evidence pairs.
+        Each record requires: 'field', 'claimed_value', 'evidence_value',
+        and optional 'is_valid' (defaults True).
+        """
+        stratified: Dict[str, List[float]] = {k: [] for k in self.alpha_dict}
+        for rec in calibration_records:
+            if not rec.get("is_valid", True):
+                continue
+            field = str(rec["field"])
+            stratified.setdefault(field, [])
+            score = self.compute_discrepancy(rec["claimed_value"], rec["evidence_value"])
+            stratified[field].append(score)
+
+        for field, scores in stratified.items():
+            n = len(scores)
+            self.calibration_sizes[field] = n
+            if n == 0:
+                self.quantiles[field] = 0.0
+                continue
+            alpha = self.alpha_dict.get(field, 0.05)
+            q_level = min(1.0, math.ceil((n + 1) * (1.0 - alpha)) / n)
+            sorted_scores = sorted(scores)
+            idx = min(max(0, int(math.ceil(q_level * n)) - 1), n - 1)
+            self.quantiles[field] = round(float(sorted_scores[idx]), 6)
+
+        self.is_calibrated = True
+        return self.quantiles
+
+    def evaluate_field(
+        self,
+        field: str,
+        claimed_value: float,
+        evidence_value: float,
+    ) -> Dict[str, Any]:
+        """Classify a numerical comparison into ALLOW, ESCALATE, or BLOCK."""
+        s = self.compute_discrepancy(claimed_value, evidence_value)
+        q_hat = self.quantiles.get(field, 0.0)
+        escalate_cap = q_hat * self.escalate_multiplier if q_hat > 0 else 0.0
+
+        if s <= q_hat:
+            decision = "ALLOW"
+        elif s <= escalate_cap:
+            decision = "ESCALATE"
+        else:
+            decision = "BLOCK"
+
+        return {
+            "decision": decision,
+            "field": field,
+            "discrepancy": round(s, 6),
+            "q_hat": q_hat,
+            "escalate_cap": round(escalate_cap, 6),
+        }
