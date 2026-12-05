@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: agentguard-dashboard
+    runtime: docker
+    plan: free
+    envVars:
+      - key: AGENTGUARD_BM25_ONLY
+        value: "1"
+      - key: PORT
+        value: "10000"
+    healthCheckPath: /api/health
